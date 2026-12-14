@@ -4,5 +4,6 @@
   "cssTheme": "Blue Topaz",
   "enabledCssSnippets": [
     "circuitjs-size"
-  ]
+  ],
+  "showRibbon": true
 }

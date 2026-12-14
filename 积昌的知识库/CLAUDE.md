@@ -74,7 +74,7 @@
 | **① 临时脚本文件** | 临时生成的 `.py`、`.bat`、`.sh`、`.ps1`、`.js` 等脚本，文件名以 `_` 或 `temp_` 或 `tmp_` 开头 | `_extract_pdf.py`、`_parse_pdf.ps1`、`_run_extract.bat`、`extract_temp.py`、`lark-resources/_extract.ps1` 等 |
 | **② 测试用图片文件** | 根目录下以 `test_` 开头的 `.png` 文件（数学公式渲染测试等测试用途） | `test_math.png`、`test_leq.png` 等 |
 | **③ 测试/调试/杂项文件** | 根目录下的 `temp_`/`tmp_` 开头文件、`benchmark.json`、`pdf_content.json` 等测试或调试产物 | `temp_debug.pdf`、`pdf_content.json`、`benchmark.json` |
-| **④ 图片中间产物文件夹（`_*img` 模式）** | 全库任意位置以 `_` 开头且以 `img` 结尾的文件夹（如 `_pdf_img` 逐页转图 `page-*.png`、`_sany_img` 材料图片 `img_*.png`；源文件始终保留，图片可随时重新生成；`源文件/` 保留目录除外） | `评奖评优/_pdf_img/`、`_sany_img/img_1.png` 等 |
+| **④ 图片中间产物文件夹（`_*img` 模式）** | 全库任意位置以 `_` 开头且以 `img` 结尾的文件夹（如 `_pdf_img` 逐页转图 `page-*.png`、`_sany_img` 材料图片 `img_*.png`；源文件始终保留，图片可随时重新生成；`资料库/源文件/` 保留目录除外） | `评奖评优/_pdf_img/`、`_sany_img/img_1.png` 等 |
 
 > 删除时默认使用 `dangerously-skip-permissions` 模式。
 
@@ -123,8 +123,6 @@
 
 在解释、说明、注释、提交信息等**所有文本输出**中，一律使用简体中文，不要夹杂外语。
 
-> [!注意] 飞书相关规则仅适用于用户通过 Obsidian 直接下达的飞书任务，不适用于企业微信自动化任务。
-
 ## Claudian 历史记录标题必须使用中文
 
 **Claudian 的历史聊天记录标题（`.claudian/sessions/*.meta.json` 中的 `title` 字段）一律使用简体中文**，禁止使用英文或其他语言标题。
@@ -156,8 +154,6 @@ lark-cli docs +update --doc "URL" --command append --content '<p>内容</p>' --a
 lark-cli docs +fetch --doc "URL" --as bot
 ```
 
-> 只在处理飞书相关任务时执行身份选择，企业微信自动化任务无需处理。
-
 ### 验证方式（仅飞书任务）
 
 当处理飞书相关任务时，可以根据需要验证当前可用的身份：
@@ -165,46 +161,6 @@ lark-cli docs +fetch --doc "URL" --as bot
 lark-cli auth status       # 查看当前可用身份
 lark-cli config default-as # 查看默认身份配置
 ```
-
-## 企业微信自动化任务处理规则
-
-当你通过 `wecom-service` 收到来自企业微信的自动化任务时（prompt 以 "🔴 自动化任务 — 来自企业微信" 开头），遵循以下规则：
-
-### ⚠️ 重要：禁止飞书操作
-
-**企业微信任务与飞书完全无关。禁止执行任何飞书（lark）相关操作，包括：**
-- ❌ `lark-cli auth status` 等身份验证命令
-- ❌ 加载或使用任何飞书 skill（lark-shared、lark-im、lark-doc 等）
-- ❌ 检查飞书登录状态
-- ❌ 切换飞书身份
-
-直接根据 prompt 内容执行任务即可。
-
-### 回复格式
-
-- **简洁优先**：企业微信消息有长度限制，回复控制在指定字数以内
-- **结构化**：使用适当的换行和符号提升可读性
-- **直接行动**：无需 Step 0 的三问题询问（路径和信息已在 prompt 中提供），直接执行
-
-### 文件处理
-
-1. 收到 PDF/文档文件时，使用 `meeting-summary` skill 处理
-2. 按照 prompt 中指定的路径和名称直接写入
-3. 处理完成后必须写入磁盘（`Write` 工具）
-4. 结果回复仅需简要说明（100-200字），完整内容在 Vault 中
-
-### 搜索任务
-
-1. 使用 `Grep` 工具在 `总结好的大纲以及笔记/` 目录搜索
-2. 结果以简洁列表回复，每条附带文件路径
-
-### 资源文件
-
-- 企业微信上传的文件存放在 `中间文件/wecom-resources/` 目录（在 Vault 内）
-- 处理完成后不需要清理（用户可能后续使用）
-- 不要在此目录存放其他文件
-
-> 📁 企业微信服务程序位于 `D:\积昌的知识库\总结好的大纲以及笔记\技能\AI\智能助手的配置\企业微信智能助手\微信智能助手\`，启动脚本为 `restart-service.bat`
 
 ## 飞书自动化任务处理规则
 
@@ -234,11 +190,11 @@ lark-cli config default-as # 查看默认身份配置
 
 ### 资源文件
 
-- 飞书上传的文件存放在 `中间文件/lark-resources/` 目录（在 Vault 内）
+- 飞书上传的文件存放在 `资料库/中间文件/lark-resources/` 目录（在 Vault 内）
 - 该目录视为**中间/暂存目录**：其中的下载/转换中间产物（认证二维码、学员案例提取、群消息图片、近期爆款 dump、`_*.png` 等）在会话结束后由 `SessionEnd` hook 自动清理（详见 `.claude/CLAUDE.md` 的「中间文件自动清理规则」）；保留 `数字人口播脚本发音处理.html` 等在用工具，以及未列入清理清单的业务文件。
 - 不要在此目录存放其他文件
 
-> 📁 飞书服务程序位于 `D:\积昌的知识库\总结好的大纲以及笔记\技能\AI\智能助手的配置\飞书智能助手\飞书智能助手\`，启动脚本为 `restart.bat`
+> 📁 飞书服务程序位于 `D:\积昌的知识库\总结好的大纲以及笔记\个人\技能\AI\智能助手的配置\飞书智能助手\飞书智能助手\`，启动脚本为 `restart.bat`
 
 ### 飞书服务自动重启规则
 
@@ -255,7 +211,7 @@ lark-cli config default-as # 查看默认身份配置
 
 2. **如果服务未运行，启动它：**
    ```bash
-   cd "D:\积昌的知识库\总结好的大纲以及笔记\技能\AI\智能助手的配置\飞书智能助手\飞书智能助手" && python server.py
+   cd "D:\积昌的知识库\总结好的大纲以及笔记\个人\技能\AI\智能助手的配置\飞书智能助手\飞书智能助手" && python server.py
    ```
    不要使用 `restart.bat`，因为它会 `taskkill /f /im python.exe` 杀死所有 Python 进程（包括 Claude 自己）。
 

@@ -30,6 +30,7 @@ div.obsidian-local-rest-api-content pre {
   background-color: var(--background-modifier-cover);
   font-family: monospace;
   user-select: all;
+  overflow-x: auto;
 }
 
 div.obsidian-local-rest-api-content p {
@@ -104,6 +105,13 @@ div.obsidian-local-rest-api-content div.certificate-regeneration-recommended {
   border: 2px solid #ffff00;
 }
 
+/* Informational, not a warning: the certificate still works, an update exists. */
+div.obsidian-local-rest-api-content div.certificate-update-available {
+  padding: 10px 20px;
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+}
+
 div.obsidian-local-rest-api-content table.api-urls tr {
   width: 100%;
 }
@@ -116,6 +124,18 @@ div.obsidian-local-rest-api-content table.api-urls td {
 div.obsidian-local-rest-api-content table.api-urls tr.disabled td.name,
 div.obsidian-local-rest-api-content table.api-urls tr.disabled td.url {
   text-decoration: line-through;
+}
+
+div.obsidian-local-rest-api-content table.api-urls .server-status-label {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+div.obsidian-local-rest-api-content table.api-urls .server-status-reason {
+  margin-top: 0.25em;
+  color: var(--text-error);
+  font-size: var(--font-ui-small);
+  overflow-wrap: anywhere;
 }
 
 div.obsidian-local-rest-api-settings div.setting-item-control {

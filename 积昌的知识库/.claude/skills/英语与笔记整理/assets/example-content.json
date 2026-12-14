@@ -1,0 +1,745 @@
+{
+  "title": "举重奶奶的逆龄人生 · 旁批笔记",
+  "subtitle": "45 篇短文搞定 3500 词 · 第 3 篇 ｜ 范文精读 + 语法点 · 单词联想记忆",
+  "note": "说明：黑色大字为范文原文（印刷体）；其下批注（手写体）按颜色分两块 ——蓝色＝「语法点」（时态、非谓语、句型、长难句拆解等），红色＝「单词联想记忆」（词义辨析、词性、还原、词根词缀、联想例子、原文用法等）。词条格式：首行＝词条＋词性〔v. 动词 / n. 名词 / adj. 形容词…〕，次行＝「义：…」先把词义讲清，其后按需跟「还原 / 例 / 语法 / 原文 / 拓展」等标注行，把老师课上讲的例子与推导过程一并记下。由一个词引申／派生出的其他词或义项，用一整条花括号箍住、自上而下编号分点列举。批注里的英文一律用意大利斜体。",
+  "label_g": "语法点",
+  "label_w": "单词联想记忆",
+  "cont_text": "（承接上页 · 同一句的批注）",
+  "footer": "第 {i} / {n} 页　·　举重奶奶的逆龄人生 · 旁批笔记",
+  "sentences": [
+    {
+      "text": "Evelyn Donohue is a 65-year-old grandma.",
+      "items": [
+        {
+          "tag": "W",
+          "term": "Evelyn / Donohue",
+          "pos": "",
+          "meaning": "人名（女名 Evelyn；姓 Donohue）",
+          "extra": [
+            "读音：美式与英式读法不同，两种都对，不必纠结"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "65-year-old",
+          "pos": "复合形容词",
+          "meaning": "65 岁的",
+          "extra": [
+            "构成：数词 + 名词单数 + 形容词，中间加连字符（名词不加 -s）",
+            "作定语：a 65-year-old grandma；作表语时还原为 She is 65 years old"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "grandma",
+          "pos": "n.",
+          "meaning": "奶奶、外婆（口语，＝ grandmother）",
+          "extra": []
+        }
+      ]
+    },
+    {
+      "text": "She only started to exercise seven years ago after having a wake-up call.",
+      "items": [
+        {
+          "tag": "G",
+          "term": "语序调整",
+          "pos": "",
+          "meaning": "他 7 年前才开始锻炼（在有了一次警醒之后）",
+          "extra": [
+            "老师提醒：单词个个都认识、连在一起却读不懂，多半是中英语序差异——按中文思维把信息重新排列",
+            "only started to exercise seven years ago：直译「仅仅开始锻炼／7 年前」，再调成「7 年前才开始锻炼」才地道"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "started to exercise",
+          "pos": "",
+          "meaning": "开始锻炼",
+          "extra": [
+            "start to do ＝ start doing，两种都可以"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "after having a wake-up call",
+          "pos": "",
+          "meaning": "在一次警醒之后",
+          "extra": [
+            "after 是介词 → 后面动词用 -ing（having）",
+            "having a wake-up call 整块＝一个动名词短语，作名词短语用来交代时间／动作先后"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "wake-up call",
+          "pos": "n.",
+          "meaning": "警醒、警示；（猛然）醒悟",
+          "extra": [
+            "本义＝酒店前台的「叫醒电话」→ 今天多指「让你幡然醒悟的警示／事件」（如身体发出信号，提醒你该改变）",
+            "原文：after having a wake-up call——直译「一次唤醒电话」不通，需按语境处理成「一次警醒」"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "拓展 · 隐喻名词短语",
+          "pos": "",
+          "meaning": "英语常用「简单名词短语」传递隐喻，阅读里很常见",
+          "extra": [
+            {
+              "brace": [
+                "a red flag：扫雷游戏里插一面小红旗＝预警、警示（与 wake-up call 相近，但后者更强调「让你醒过来、看清局面、做出改变」）",
+                "an uphill battle：往山上爬的战役（出自 Miley Cyrus《The Climb》）＝艰难的斗争、难关、需付出很多努力的任务；There's always an uphill battle.",
+                "a crossroad(s)：人生的十字路口＝何去何从、令人迷茫的重要时间节点",
+                "a far cry from：cry 除「哭」外还可指「大声呼喊」——站得很远呼喊、声音一路减弱，对方收到的信号与你发出的不一致 → 两个事物大相径庭；用法 a is a far cry from b（麦当劳 vs 肯德基）"
+              ]
+            },
+            "拓展（歌曲）：interlude ＝ 间歇、幕间衔接曲（A妹《Eternal Sunshine》中的 Saturn Returns: Interlude）；歌词 sort out who you really are 里 sort (out) ＝ 分门别类地整理 → 搞清楚"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "She'd been struggling with eating disorders and health issues, which ultimately led her to getting surgery.",
+      "items": [
+        {
+          "tag": "G",
+          "term": "长难句框架",
+          "pos": "",
+          "meaning": "逗号后由 which 引导非限定性定语从句",
+          "extra": [
+            "非限定从一般对前面的主句（或某个名词）作补充说明；先看主干，再看从句",
+            "主干：She had been struggling with eating disorders and health issues"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "She'd been struggling",
+          "pos": "",
+          "meaning": "她（在那之前）一直在挣扎",
+          "extra": [
+            "She'd ＝ She had → 打回原形 had been struggling",
+            "时态推导：have done（现在完成，从过去到现在）→ 想强调「持续进行」就加 be doing → have been doing（现在完成进行）→ 再往前倒推一步 → had been doing（过去完成进行＝「过去的过去」）",
+            "语境：她在 7 年前那次警醒之后才开始锻炼，而在此之前一直如何如何 → 正是「过去的过去」"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "struggle",
+          "pos": "v. · n.",
+          "meaning": "（v.）挣扎、努力抗争，想从困境中脱身　（n.）挣扎、努力",
+          "extra": [
+            "还原：struggling → 去掉 -ing、补回不发音的 e → struggle",
+            "例：谐音「死拽」——想象一只狗被死死拽住，它就在那儿不停扑棱、各种动，拼命要从困境里挣脱",
+            "语法：这类「挣扎」动词多为不及物动词——不及物动词不依靠别的事物就能把意思表达完整；对比及物动词 buy：你喊一句「我买！」，别人一定追问「买什么？」，句子不完整",
+            "原文：She had been struggling with … → 用介词 with 引出「挣扎于何事」；struggle 在此显然是不及物动词用法"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "eating disorder",
+          "pos": "n.",
+          "meaning": "（饮食）失调、紊乱",
+          "extra": [
+            "构词：dis-（否定前缀）+ order（顺序、规律）→ 不按顺序、不规律 → 紊乱"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "order",
+          "pos": "v. · n.",
+          "meaning": "（v.）命令；点（菜）；订购　（n.）命令、指令；点菜；订单；顺序、条理",
+          "extra": [
+            "由一个 order 引申出的四个义项：",
+            {
+              "brace": [
+                "命令：v. order 表命令 → n. 也有「命令」义，也可译作「指令」（下达了一个命令／指令）",
+                "点菜：v. order some food → n. 仍是「点菜」这件事；服务员会问 May I take your order?＝现在可以为您点菜了吗",
+                "订购：v. 订购商品 → n. 就是「订单」；网购时网站提示 Your order has been placed.＝您的订单已下（place 本义「放置」——把订单那张纸放上去，订单就成了）",
+                "顺序：in order ＝ 按一定顺序、有条理；out of order ＝ 乱了 → 失控、失灵、出故障；in order to do ＝ 为了、以便于（与 in order 是两码事，别混）"
+              ]
+            },
+            "原文：eating disorder ＝ 饮食方面的紊乱（disorder 即 dis- + order）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "issue",
+          "pos": "n. · v.",
+          "meaning": "（n.）重大问题、令人担忧的问题、忧虑；期号、发行物　（v.）发出、发行、签发",
+          "extra": [
+            "由一个 issue 引申出的三个义项（义项从「护照」展开：护照首页有 place of issue 签发地、date of issue 签发日期）：",
+            {
+              "brace": [
+                "（n.）重大问题、令人担忧的问题、忧虑（原文 health issues 即此义）",
+                "（n.）期号、发行物——一期一期的「期刊」",
+                "（v.）发出、发行、签发：issue a visa（发签证）、issue a passport（签发护照）、issue a statement（发布说明，多指政府／警方就某事件发声）"
+              ]
+            },
+            "原文：health issues ＝ 健康方面那些令人担忧的问题"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "ultimately",
+          "pos": "adv.",
+          "meaning": "最终地；根本上（＝ finally，但更强调「终极状态、核心根源与本质」）",
+          "extra": [
+            "对照：《终极笔记》英译名是 Ultimate Note 而非 Final Note——正因为要强调「终极、本质」；ultimate secret / ultimate purpose",
+            "辨析：finally 更像「按步骤一步步走到最后」，ultimate 更重「终极、本质」；日常表达里两者常可互换"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "led her to getting surgery",
+          "pos": "",
+          "meaning": "导致她（不得不）去做手术",
+          "extra": [
+            "打回原形 lead，此处 led 是过去式；to 是介词，故后面用 getting",
+            "which 代指的是前面整句话所说的事——这件事让她去做手术"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "surgery",
+          "pos": "n.",
+          "meaning": "外科手术",
+          "extra": [
+            "记忆钩子：sur- 前缀＝在……之上（如 surface 表面）→ 外科＝在身体表面／外部动刀，正好对应",
+            "同根／对照词：",
+            {
+              "brace": [
+                "surgeon ＝ 外科医生",
+                "physician ＝ 内科医生",
+                "internal medicine ＝ 内科",
+                "external ＝ 外部的（把 in 换成 ex）"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "After that experience, she knew that she needed to make a change.",
+      "items": [
+        {
+          "tag": "G",
+          "term": "After that experience",
+          "pos": "",
+          "meaning": "在经历了那件事之后",
+          "extra": [
+            "after + 名词短语，作时间状语"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "make a change",
+          "pos": "",
+          "meaning": "做出改变",
+          "extra": [
+            "make a change＝作出改变（change 前用 a）"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Determined to turn her life around, Ms Donohue began to work out and follow a healthy lifestyle, before discovering a passion for weightlifting.",
+      "items": [
+        {
+          "tag": "G",
+          "term": "Determined to ...（句首状语）",
+          "pos": "",
+          "meaning": "下定决心去……",
+          "extra": [
+            "打回原形 determine：determine to do sth ＝ 某人（在某个瞬间、动态地）下决心做某事",
+            "sb be determined to do ＝ 处于「已下定决心」的状态",
+            "此处 determined 是过去分词，作用相当于形容词，描述主语当下的状态（happy / sad 同理）",
+            "用法：形容词或过去分词 + 逗号、放句首作状语，描述主句主语此刻的状态——作文里可放心用；它本身后面还能接东西，所以自然接上不定式 to turn her life around"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "turn her life around",
+          "pos": "",
+          "meaning": "（让她的）生活发生翻天覆地的变化",
+          "extra": [
+            "turn around 本义「转身」→ 引申「人生的华丽转身」"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "work out",
+          "pos": "v.",
+          "meaning": "（此处）锻炼；另有「解决、算出」之义",
+          "extra": [
+            "① work sth out / work it out / work out a problem ＝ 把问题解决、算出来",
+            "② 此处引申为「锻炼」——让身体运作起来、动起来，并希望获得一定的结果"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "follow a healthy lifestyle",
+          "pos": "",
+          "meaning": "遵循健康的生活方式",
+          "extra": [
+            "follow ＝ 跟着走 → 一路照做下去"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "before discovering",
+          "pos": "",
+          "meaning": "在（发现）……之前",
+          "extra": [
+            "before 是介词 → 后接动词用 -ing，表先后顺序"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "weightlifting",
+          "pos": "n.",
+          "meaning": "举重（奥运项目）",
+          "extra": [
+            "构词：lift（举起）+ weight（重量、体重）",
+            "辨析：weigh 是动词「称重」→ 称出来的才是 weight（重量／体重）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "passion",
+          "pos": "n.",
+          "meaning": "热情、酷爱；强烈的情感",
+          "extra": [
+            "核心义＝一个人「强烈的情感」；人遭受巨大痛苦、苦难时最容易被激发强烈情感 → 大写的 The Passion 专指「耶稣受难」（电影《耶稣受难记》The Passion of the Christ）",
+            "搭配：have a passion for sth ＝ 对某事有热情；be passionate about sth（-ate 形容词尾）",
+            "用法：写邀请信可说「我知道你对此充满热情，所以邀请你」——合情合理、拿捏对方心理，比 like / love 高级"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Since setting out on the journey, the fitness lover has not only managed to grow an impressive set of muscles — but also a huge following on social media.",
+      "items": [
+        {
+          "tag": "G",
+          "term": "长句拆解",
+          "pos": "",
+          "meaning": "句子之所以长，是因为有 not only ... but also ...",
+          "extra": [
+            "先抓结构、再看主语是什么——The fitness lover 指的就是 Evelyn 这个人"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "Since setting out on ...",
+          "pos": "",
+          "meaning": "自从踏上这段旅程",
+          "extra": [
+            "since 是介词 → 后接动词用 -ing（setting out）"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "the fitness lover（定冠词 the）",
+          "pos": "",
+          "meaning": "这位健身爱好者",
+          "extra": [
+            "the 表特指：加了 the 就是那个你我都很清楚的、独一无二的人（＝Evelyn）",
+            "不加 the 则泛指所有爱健身的人（＝ someone who loves fitness）",
+            "呼应「第二次提及才用 the」的规矩——学语法最终是为表意清晰服务"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "manage to do sth",
+          "pos": "v.",
+          "meaning": "设法做成某事（多含克服困难后成功）",
+          "extra": [
+            "词根 MANUS ＝ 手 → 同根词：",
+            {
+              "brace": [
+                "manual ＝ 手册、用手的",
+                "manufacture ＝ 制造（工厂里用手大批量生产）",
+                "manipulate ＝ 操控（像扯线木偶）",
+                "manager ＝ 经理（manage + -er）"
+              ]
+            },
+            "为什么会有「管理」义：古人驾驭马车时手握缰绳，控制马的方向、速度、停走——这不就是在做管理吗"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "impressive",
+          "pos": "adj.",
+          "meaning": "令人印象深刻的、令人赞叹的",
+          "extra": [
+            "拆词：in-（向里）+ press（按）+ -ive（充满……属性的形容词后缀）→ 用大拇指往手上按，留下一个印子 → 印象深刻",
+            "同根：impression（-ion 名词后缀）→ first impression 第一印象"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "a huge following",
+          "pos": "n.",
+          "meaning": "（社交媒体上的）大批粉丝、关注者",
+          "extra": [
+            "following 本义＝「人们跟随」这个动作 → 引申为粉丝、追随者（＝ followers）",
+            "例：Ins 上粉丝最多的是 C 罗（仅次于官方号），其后是梅西、Selena Gomez；主页上 Follow＝关注、私信，posts＝发布的内容"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "huge",
+          "pos": "adj.",
+          "meaning": "巨大的",
+          "extra": [
+            "拓展——表「大」一网打尽（由 big 一路引申）：",
+            {
+              "brace": [
+                "big：普通的大",
+                "large：尺寸大",
+                "huge：视觉震撼／冲击（a huge success）",
+                "enormous：e + normal，超出平常的极大、异常、极端",
+                "vast：空间上广袤的广阔",
+                "massive：影响深远、有厚重感（-ive 形容词尾，mass ＝ 大量）",
+                "gigantic：giant 巨人，如《哈利波特》里的海格"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "post",
+          "pos": "v. · n.",
+          "meaning": "（v.）邮寄；发布（内容）　（n.）邮政、邮件",
+          "extra": [
+            "同根词：",
+            {
+              "brace": [
+                "postage ＝ 邮费",
+                "poster ＝ 海报（要张贴出去发布信息）",
+                "post 作动词 ＝ 发布（帖子／内容）"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The well-liked grandma regularly posts workout content, explaining there's no reason others can't look this good.",
+      "items": [
+        {
+          "tag": "W",
+          "term": "well-liked",
+          "pos": "adj.",
+          "meaning": "广受喜爱的、受欢迎的",
+          "extra": [
+            "well- 复合构词：well-behaved（乖巧宝宝）、well-known（众所周知的）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "regularly",
+          "pos": "adv.",
+          "meaning": "规律地、定期地",
+          "extra": [
+            "打回原形 regular：词根与「尺子」有关——rule（规则）、ruler（尺子）都体现「按一定规律」",
+            "同族词：",
+            {
+              "brace": [
+                "irregular ＝ 不规则的（加 ir-）",
+                "regulate ＝ 调节、控制、管理（-ate 动词尾）",
+                "regulation ＝ 规章制度（名词）"
+              ]
+            },
+            "用法：a regular customer ＝ 常客（定期来的人）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "posts",
+          "pos": "v.",
+          "meaning": "发布（内容）",
+          "extra": [
+            "核心动词带三单小尾巴 -s；此处指频繁发布与锻炼相关的视频／内容（构词见上页 post 条）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "content",
+          "pos": "n. · adj.",
+          "meaning": "（n.）内容；目录；含量　（adj.）满意的",
+          "extra": [
+            "作名词的三个核心义：",
+            {
+              "brace": [
+                "内容",
+                "目录（书里呈现内容的那几页，作「目录」讲必用复数 contents）",
+                "含量（事物里面所含的成分）"
+              ]
+            },
+            "引申：正因为一个事物／生活有各种丰富的内容，人才容易满足 → be content with sth ＝ 对……满意"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "explaining（伴随状语）",
+          "pos": "",
+          "meaning": "解释说（伴随作状语）",
+          "extra": [
+            "-ing 短语放句末作伴随状语，说明主语同时发出的另一个动作（此处 explaining 与 posts 同时发生）"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "there's no reason others can't ...",
+          "pos": "",
+          "meaning": "没有理由（别人）不能……",
+          "extra": [
+            "双重否定表肯定：no reason + can't；翻译时可直接正面译",
+            "严格版是 why 引导的定语从句，此处省略了 why：There is no reason why others can't look this good",
+            "why ＝ for which（关系副词＝介词 for + which，which 代先行词 reason）→ Others can't look this good for this reason",
+            "仿写：没有理由我学不好英语 → There is no reason why I can't learn English well.（why 后必须接完整句子）"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "She said it was all down to some key aspects.",
+      "items": [
+        {
+          "tag": "W",
+          "term": "it was all down to",
+          "pos": "",
+          "meaning": "这一切都归结于……",
+          "extra": [
+            "联想：down（往下）+ to（直到）——寻找一个问题的根源时会层层往下推导，直到找到核心原因"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "some key aspects",
+          "pos": "n.",
+          "meaning": "几个关键的方面、要点",
+          "extra": [
+            "构词：a-（一个）+ spect（看）→ 从一个角度看，只能看到事物的某一个方面"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "\"Hold on: Consider failure as a stepping stone to success and never give up. Stick to your plan,\" she said.",
+      "items": [
+        {
+          "tag": "W",
+          "term": "Hold on",
+          "pos": "v.",
+          "meaning": "坚持住、别放弃",
+          "extra": [
+            "拆解：hold（抓住、稳住）+ on（持续）→ 紧紧握住别松手＝坚持着",
+            "拓展：艾薇儿《Keep Holding On》——本篇课后作业；make it through ＝ 度过、撑过难关"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "Consider A as B",
+          "pos": "",
+          "meaning": "把 A 看作 B",
+          "extra": [
+            "consider 除「认为」外，还有「仔细考虑」之意"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "failure",
+          "pos": "n.",
+          "meaning": "失败",
+          "extra": [
+            "还原：fail + -ure（名词后缀）→ failure",
+            "fail（v.）：不及格、未能做到（fail to do sth / fail sth）；核心是「没能做到」",
+            "拓展：读后续写经典句 Words fail me.（言语辜负了我＝找不到词来描述此刻心境）",
+            "引申：还可表「衰退、失灵」——eyesight fails（视力衰退）、光线逐渐减弱、健康每况愈下、机器出故障失灵"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "-ure 名词后缀",
+          "pos": "",
+          "meaning": "动词 + -ure → 名词",
+          "extra": [
+            "由动词加 -ure 派生的名词：",
+            {
+              "brace": [
+                "depart（离开）→ departure（离开、出境；机场的 arrival 抵达 / departure 出发）",
+                "press（往下压）→ pressure（压力）",
+                "expose（去掉不发音的 e）→ exposure（暴露、曝光）",
+                "close → closure（关闭）"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "a stepping stone to success",
+          "pos": "n.",
+          "meaning": "通向成功的垫脚石",
+          "extra": [
+            "stepping stone ＝ 垫脚石 → 通向成功的垫脚石"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "Stick to your plan",
+          "pos": "v.",
+          "meaning": "坚持你的计划（不要变）",
+          "extra": [
+            "stick 作名词＝棍棒；作动词＝粘、粘贴——想象拿一根粘了胶的棍子去粘树上的知了（名词、动词一并记下）",
+            "和计划紧紧「粘」在一起＝死死遵循、坚持；sticker ＝ 贴纸（同源）"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "\"Help others: Lift others up on your journey. Success is sweeter when shared.\"",
+      "items": [
+        {
+          "tag": "W",
+          "term": "Lift others up",
+          "pos": "v.",
+          "meaning": "帮助、提携他人",
+          "extra": [
+            "联想：lift ＝ 举起 → 把别人举起来／托举别人 → 帮助他人"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "Success is sweeter when shared",
+          "pos": "",
+          "meaning": "成功因分享而更甜美",
+          "extra": [
+            "状语从句的省略：补全为 when it is shared（it ＝ success）",
+            "积累：可作读后续写的点睛升华句，或用人物话语把它点出来"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "She previously explained that \"you do not need to have an amazing body to exercise ... the goal is to feel good, not look good.\"",
+      "items": [
+        {
+          "tag": "W",
+          "term": "previously",
+          "pos": "adv.",
+          "meaning": "先前地、之前",
+          "extra": [
+            "联想：美剧前情回顾 Previously on ...（《吸血鬼日记》《生活大爆炸》《闪电侠》）——有大把「前情」要回顾，这个词想不记住都难",
+            "去 -ly → previous ＝ 先前的（词义单一）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "amazing",
+          "pos": "adj.",
+          "meaning": "令人惊叹的、迷人的",
+          "extra": [
+            "还原：amaze（使某人感到惊奇）→ amazing（令人惊奇的）／amazed（感到惊奇的）",
+            "构词：a + maze（迷宫）——迷宫让人惊叹、感到意外",
+            "同类：interest（使感兴趣）→ interesting（令人有趣的）／interested（对……感兴趣的）"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "the goal is to feel good, not look good",
+          "pos": "",
+          "meaning": "目标是感觉好，而不是看起来好",
+          "extra": [
+            "辨析：goal 更偏「需长期努力的长期目标」；aim 取自「瞄准」，多为短期目标",
+            "为什么用不定式 to feel good（而非 feeling good）：不定式表「将来」——你的目标是锻炼之后你会感觉好",
+            "仿写：My goal is to become a scientist."
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Ms Donohue used to be laughed at for being too old to work out, but she has proved the doubters wrong in the best possible way and has indeed become an inspiration for many social media users.",
+      "items": [
+        {
+          "tag": "G",
+          "term": "句子结构",
+          "pos": "",
+          "meaning": "but 转折 + 并列句",
+          "extra": [
+            "but 后是并列句，and 并列两个谓语（都用现在完成时）；最后再跟一个介词短语 for many social media users"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "used to be laughed at",
+          "pos": "",
+          "meaning": "（过去）常常被嘲笑",
+          "extra": [
+            "used to do ＝ 过去常常（现在不了）；此处把被动 be laughed at 套进 used to do 的不定式里"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "too old to work out",
+          "pos": "",
+          "meaning": "太老了，以至于没法锻炼",
+          "extra": [
+            "too ... to ... ＝ 太……以致不能……"
+          ]
+        },
+        {
+          "tag": "G",
+          "term": "proved the doubters wrong",
+          "pos": "",
+          "meaning": "证明了质疑者是错的",
+          "extra": [
+            "主谓宾宾补结构：wrong（形容词）补充说明宾语 the doubters；prove sb wrong ＝ 证明某人错了"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "doubters",
+          "pos": "n.",
+          "meaning": "质疑者、怀疑者",
+          "extra": [
+            "还原：doubt（怀疑）+ -er → doubter（发出质疑的人）",
+            "doubt 可作 v.（I doubt that ...）也可作 n.；There is no doubt that ... ＝ 毫无疑问……",
+            "同理变形：hate → hater（黑子、讨厌你的人，如 Jenny 歌里的 haters）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "in the best possible way",
+          "pos": "",
+          "meaning": "以最棒、最有力的方式（回击）",
+          "extra": [
+            "可整体记下，用作「以最好的方式证明自己」"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "indeed",
+          "pos": "adv.",
+          "meaning": "确实、的确",
+          "extra": [
+            "拆解：in + deed（deed ＝ 行为，good deed 善行 / bad deed 恶行）——看一个人的本质，看的是他「所做」而非他「所说」，就是 in fact",
+            "谚语：A friend in need is a friend indeed.（患难见真情）"
+          ]
+        },
+        {
+          "tag": "W",
+          "term": "an inspiration for",
+          "pos": "n.",
+          "meaning": "激励人心的人（或事）",
+          "extra": [
+            "构词：in-（往里）+ spir（气、精神）→ 仿佛往你身体里注入一口气、让你重新焕发能量 → 激励",
+            "动词：inspire sb to do sth ＝ 激励某人做某事；名词 inspiration 既可指事，也可指人"
+          ]
+        }
+      ]
+    }
+  ]
+}

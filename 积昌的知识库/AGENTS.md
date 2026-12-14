@@ -13,7 +13,7 @@
 - 三层架构：
   - **契约层（规则）**：`.claude/` → `CLAUDE.md` + `LLM-WIKI-SCHEMA.md`
   - **wiki 层（由 AI 维护）**：`自动维护知识库/` → 含 `index.md`（总目录）、`log.md`（时间线日志）、来源页、概念页
-  - **原始层（待整理）**：`收件箱/`
+  - **原始层（待整理）**：`资料库/收件箱/`
   - **归档区**：`已整理好的文件/`（用户拥有，只读，未获明确指令不得修改）
 - 你的 Skills 位于 `.agents/skills/`（Codex 自动发现），与 `.claude/skills/` 中的技能一一对应（Codex 侧为英文名版本，见第 3 节对照表）。
 
@@ -21,7 +21,7 @@
 
 开始任何任务之前，必须依次**完整读取并严格遵守**以下文件：
 
-1. `CLAUDE.md`（根目录）——知识库定义、任务执行准则、临时文件清理规则、飞书/企业微信任务规则、GitHub 备份规则
+1. `CLAUDE.md`（根目录）——知识库定义、任务执行准则、临时文件清理规则、飞书任务规则、GitHub 备份规则
 2. `.claude/CLAUDE.md` ——知识库硬性规则（命名规则、文件夹权限、Skill 安装位置、权限模式、文档查询顺序等）
 3. `.claude/LLM-WIKI-SCHEMA.md` ——LLM Wiki 维护契约（ingest / query / lint 工作流、页面规范）
 4. `自动维护知识库/index.md` ——wiki 总目录，用于定位本次任务需要查阅的文档
@@ -38,7 +38,7 @@
 |---|---|
 | `已整理好的文件/` | **只读**——仅用户明确下达指令时才允许修改（编辑/删除/移动/重命名） |
 | `自动维护知识库/` | **可自由修改**——可随意创建、编辑、维护 |
-| `收件箱/` | **可编辑**——可整理、移动、重命名 |
+| `资料库/收件箱/` | **可编辑**——可整理、移动、重命名 |
 
 ### 文件夹 vs 文档（硬性）
 - "创建文件夹" = 创建真实目录；"创建文档" = 创建 .md 文件。二者禁止混淆，表达含糊时先问用户。
@@ -65,8 +65,8 @@
 ### LLM Wiki 每周维护
 - 每次会话开始检查 `.last-wiki-maintain` 标记文件：若距上次整理已满 7 天，先执行一轮 ingest / query / lint 整理（含 `index.md` 与 `log.md` 同步维护），完成后把标记文件更新为当天日期。
 
-### 自动化任务（飞书 / 企业微信）
-- prompt 以"🔴 自动化任务 — 来自飞书/企业微信"开头时：**禁止任何飞书操作（企业微信任务）**，或按规则执行；直接行动，回复 100–200 字，完整内容写入 vault 指定路径（`lark-resources/` / `wecom-resources/` 存放上传文件，处理完成后不清理）。
+### 自动化任务（飞书）
+- prompt 以"🔴 自动化任务 — 来自飞书"开头时：按规则直接行动，回复 100–200 字，完整内容写入 vault 指定路径（`lark-resources/` 存放上传文件，处理完成后不清理）。
 
 ### 飞书任务身份（仅飞书任务适用）
 - 文档增删改查 → 用户"落日"（`--as user`）；文档总结/读书笔记整理 → bot 身份（`--as bot`）；上司/mentor 相关文件处理 → 一律 `--as user`。
@@ -87,10 +87,9 @@
 | `llm-knowledge-base` | LLM知识库 |
 | `bm-md` | Markdown排版工具 |
 | `frontend-design` | frontend-design |
-| `wecom-summary` | 企业微信总结 |
 | `meeting-notes-organizer` | 会议笔记整理 |
 | `huage-script-writing` | 华哥脚本撰写 |
-| `innovation-competition-mentor` | 国创赛导师 |
+| `innovation-competition-mentor` | 国创赛&大创 |
 | `sop-workflow-organizer` | 工作SOP与业务线整理 |
 | `skill-health-check` | 技能健康检查 |
 | `skill-creator` | 技能创建工具 |

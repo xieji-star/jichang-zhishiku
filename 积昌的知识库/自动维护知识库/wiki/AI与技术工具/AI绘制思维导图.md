@@ -11,7 +11,7 @@ tags:
   - draw.io
   - XMind
 source:
-  - "[[总结好的大纲以及笔记/技能/AI/AIGC/AI绘制思维导图.md]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/AIGC/AI绘制思维导图]]"
 created: 2026-08-29
 updated: 2026-08-29
 ---

@@ -1,6 +1,6 @@
 {
-  "port": 27124,
-  "insecurePort": 27123,
+  "port": 27134,
+  "insecurePort": 27133,
   "enableInsecureServer": true,
   "apiKey": "4aeafbd65c3b37ddf28c2a3e1ebf6f700ffa286aec29af6ec32c96ebb148b059",
   "crypto": {

@@ -13,13 +13,13 @@ tags:
   - Vortex
   - 风控
 source:
-  - "[[../总结好的大纲以及笔记/AI/Codex模型配置大全/Codex模型配置方法大全.md]]"
-  - "[[../中间文件/lark-resources/codex++使用教程.pdf]]"
-  - "[[../总结好的大纲以及笔记/知识库FAQ/04-Codex桌面端反复重新连接（公司环境）.md]]"
-  - "[[../总结好的大纲以及笔记/知识库FAQ/05-Codex网络故障-青旅环境.md]]"
-  - "[[../总结好的大纲以及笔记/知识库FAQ/06-国外网站访问慢但Codex正常.md]]"
-  - "[[../总结好的大纲以及笔记/知识库FAQ/09-Microsoft Store打不开-青旅网络CDN被拦.md]]"
-  - "[[../总结好的大纲以及笔记/知识库FAQ/10-mihomo IPv6出站导致ChatGPT被CF风控.md]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/Codex/Codex模型配置大全/Codex模型配置方法大全.md]]"
+  - "[[../资料库/中间文件/lark-resources/codex++使用教程.pdf]]"
+  - "[[总结好的大纲以及笔记/知识库FAQ/04-Codex桌面端反复重新连接（公司环境）.md]]"
+  - "[[总结好的大纲以及笔记/知识库FAQ/05-Codex网络故障-青旅环境.md]]"
+  - "[[总结好的大纲以及笔记/知识库FAQ/06-国外网站访问慢但Codex正常.md]]"
+  - "[[总结好的大纲以及笔记/知识库FAQ/09-Microsoft Store打不开-青旅网络CDN被拦.md]]"
+  - "[[总结好的大纲以及笔记/知识库FAQ/10-mihomo IPv6出站导致ChatGPT被CF风控.md]]"
 created: 2026-07-13
 updated: 2026-08-24
 ---
@@ -130,7 +130,7 @@ Codex Desktop 是一款 AI 编程助手客户端，通过 Codex++ 启动器可�
 > curl http://127.0.0.1:39798/configs    # 看 mode 是否为 rule
 > curl -X PATCH http://127.0.0.1:39798/configs -H "Content-Type: application/json" -d '{"mode":"rule"}'  # direct→rule
 > ```
-> 若 `mode` 已是 `rule` 仍报错，才走下方第一步的风控排查。完整记录见 [[../总结好的大纲以及笔记/知识库FAQ/05-Codex网络故障-青旅环境.md]]。
+> 若 `mode` 已是 `rule` 仍报错，才走下方第一步的风控排查。完整记录见 [[总结好的大纲以及笔记/知识库FAQ/05-Codex网络故障-青旅环境.md]]。
 > ⚠️ **`mode: direct` ≠ 关闭了代理客户端**——程序仍连得上 7897，只是流量被旁路直连（VPN 失效）；切回 `rule` 即恢复隧道。修复后 TUN 若关闭**也不影响 Codex**（Codex 走系统代理 `127.0.0.1:7897`），TUN 只影响不认系统代理的程序。
 
 **第一步：确认代理路径是否被风控**
@@ -189,16 +189,16 @@ curl -X PUT "http://127.0.0.1:39798/proxies/%E8%8A%82%E7%82%B9%E9%80%89%E6%8B%A9
 > 💡 **注意**：Vortex「自动节点」可能自动切回坏线路（如新加坡），建议手动固定节点。Google 对数据中心 IP 会 429 限流（不影响 YouTube/ChatGPT）。
 
 按网络环境查档案（**先按当前所在环境选文档**）：
-- 🏠 **公寓/公司环境**（DNS 污染、出口 IP 风控、节点体检）→ [[../总结好的大纲以及笔记/知识库FAQ/04-Codex桌面端反复重新连接（公司环境）.md]]
-- 🏨 **青旅环境**（Vortex 被切 direct 模式、隧道未建立）→ [[../总结好的大纲以及笔记/知识库FAQ/05-Codex网络故障-青旅环境.md]]
+- 🏠 **公寓/公司环境**（DNS 污染、出口 IP 风控、节点体检）→ [[总结好的大纲以及笔记/知识库FAQ/04-Codex桌面端反复重新连接（公司环境）.md]]
+- 🏨 **青旅环境**（Vortex 被切 direct 模式、隧道未建立）→ [[总结好的大纲以及笔记/知识库FAQ/05-Codex网络故障-青旅环境.md]]
 
 **分流体系与新型网络故障档案**（2026-08-07 起持续沉淀）：
 
 | 档案 | 故障特征 | 一句话处置 |
 |------|---------|-----------|
-| [[../总结好的大纲以及笔记/知识库FAQ/06-国外网站访问慢但Codex正常.md]] | 浏览器外网慢但 Codex 正常 | 代理分流：OpenAI/ChatGPT 域名固定走「保 Codex 节点」，其余外网走快节点 |
-| [[../总结好的大纲以及笔记/知识库FAQ/09-Microsoft Store打不开-青旅网络CDN被拦.md]] | Store 打不开但外网正常 | 恢复 13 条 Microsoft 直连规则；下载 CDN 被青旅网络 TLS 中间人拦截需换网 |
-| [[../总结好的大纲以及笔记/知识库FAQ/10-mihomo IPv6出站导致ChatGPT被CF风控.md]] | 网页版 `Unable to load site`，报错页 IP 是 IPv6 | mihomo 配置加 `ipv6: false`，强制 IPv4 出站 |
+| [[总结好的大纲以及笔记/知识库FAQ/06-国外网站访问慢但Codex正常.md]] | 浏览器外网慢但 Codex 正常 | 代理分流：OpenAI/ChatGPT 域名固定走「保 Codex 节点」，其余外网走快节点 |
+| [[总结好的大纲以及笔记/知识库FAQ/09-Microsoft Store打不开-青旅网络CDN被拦.md]] | Store 打不开但外网正常 | 恢复 13 条 Microsoft 直连规则；下载 CDN 被青旅网络 TLS 中间人拦截需换网 |
+| [[总结好的大纲以及笔记/知识库FAQ/10-mihomo IPv6出站导致ChatGPT被CF风控.md]] | 网页版 `Unable to load site`，报错页 IP 是 IPv6 | mihomo 配置加 `ipv6: false`，强制 IPv4 出站 |
 
 > ⚠️ **关键认知升级**（06/09/10 沉淀）：
 > 1. **"Codex 能用" ≠ "节点快"**——保 Codex 节点（美国-IEPL 02）慢但能过 CF 风控，浏览流量应分流走快节点；

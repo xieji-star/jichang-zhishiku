@@ -130,6 +130,7 @@ var ObsyncPlugin = class extends import_obsidian.Plugin {
     this.settings = DEFAULT_SETTINGS;
     this.lastSyncTime = null;
     this.activeSync = null;
+    this.syncIntervalId = void 0;
   }
   async onload() {
     await this.loadSettings();
@@ -145,12 +146,39 @@ var ObsyncPlugin = class extends import_obsidian.Plugin {
     });
     this.app.workspace.onLayoutReady(() => {
       void this.syncNow(false);
+      this.startAutoSync();
     });
+    this.registerDomEvent(window, "focus", () => {
+      void this.syncNow(false);
+    });
+    this.registerDomEvent(document, "visibilitychange", () => {
+      if (!document.hidden) {
+        void this.syncNow(false);
+      }
+    });
+  }
+  startAutoSync() {
+    this.stopAutoSync();
+    const minutes = Number(this.settings.syncIntervalMinutes) > 0 ? Number(this.settings.syncIntervalMinutes) : DEFAULT_SETTINGS.syncIntervalMinutes;
+    const intervalMs = Math.max(1, minutes) * 60 * 1e3;
+    this.syncIntervalId = window.setInterval(() => {
+      if (!this.settings.token) return;
+      if (typeof document !== "undefined" && document.hidden) return;
+      void this.syncNow(false);
+    }, intervalMs);
+    console.log(`Obsync: 自动同步已启动，间隔 ${minutes} 分钟。`);
+  }
+  stopAutoSync() {
+    if (this.syncIntervalId) {
+      window.clearInterval(this.syncIntervalId);
+      this.syncIntervalId = void 0;
+    }
   }
   onunload() {
     if (this.bindingPollInterval) {
       window.clearInterval(this.bindingPollInterval);
     }
+    this.stopAutoSync();
   }
   async loadSettings() {
     const data = await this.loadData();
@@ -232,6 +260,10 @@ var ObsyncPlugin = class extends import_obsidian.Plugin {
       const response = await apiRequest(this.settings.apiBaseUrl, "/v2/sync/articles", {
         token: this.settings.token
       });
+      const pendingArticles = Array.isArray(response.articles) ? response.articles : [];
+      if (pendingArticles.length === 0) {
+        console.log("Obsync: 云端待同步队列为空（小程序未保存新内容，或内容已同步并确认）。");
+      }
       const syncIdToPath = /* @__PURE__ */ new Map();
       const files = this.app.vault.getMarkdownFiles();
       for (const file of files) {
@@ -244,9 +276,9 @@ var ObsyncPlugin = class extends import_obsidian.Plugin {
       let updated = 0;
       let failed = 0;
       const errors = [];
-      for (const article of response.articles) {
+      for (const article of pendingArticles) {
         try {
-          const isBinary = article.contentKind === "file" || !article.contentKind && article.sourceUrl.includes("/s/file-");
+          const isBinary = article.contentKind === "file" || !article.contentKind && (article.sourceUrl || "").includes("/s/file-");
           let path = "";
           if (isBinary) {
             const folder = (0, import_obsidian.normalizePath)(this.settings.syncFolder || DEFAULT_SETTINGS.syncFolder);
@@ -454,6 +486,14 @@ var ObsyncSettingTab = class extends import_obsidian.PluginSettingTab {
       (text) => text.setValue(this.plugin.settings.syncFolder).onChange(async (value) => {
         this.plugin.settings.syncFolder = value || DEFAULT_SETTINGS.syncFolder;
         await this.plugin.saveSettings();
+      })
+    );
+    new import_obsidian.Setting(containerEl).setName("\u81EA\u52A8\u540C\u6B65\u95F4\u9694\uFF08\u5206\u949F\uFF09").setDesc("\u5728\u6B64\u95F4\u9694\u5185\u81EA\u52A8\u62C9\u53D6\u4E00\u6B21\u5C0F\u7A0B\u5E8F\u5DF2\u4FDD\u5B58\u7684\u5185\u5BB9\uFF0C\u9ED8\u8BA4 1 \u5206\u949F\u3002\u6CE8\u610F\uFF1A\u63D2\u4EF6\u53EA\u62C9\u53D6\u300C\u5C0F\u7A0B\u5E8F\u4E2D\u5DF2\u4FDD\u5B58\u300D\u7684\u5185\u5BB9\uFF0C\u5728\u516C\u4F17\u53F7\u540E\u53F0\u53D1\u5E03\u6587\u7AE0\u4E0D\u4F1A\u81EA\u52A8\u540C\u6B65\u3002").addText(
+      (text) => text.setValue(String(this.plugin.settings.syncIntervalMinutes || DEFAULT_SETTINGS.syncIntervalMinutes)).onChange(async (value) => {
+        const minutes = Number(value);
+        this.plugin.settings.syncIntervalMinutes = Number.isFinite(minutes) && minutes >= 1 ? Math.floor(minutes) : DEFAULT_SETTINGS.syncIntervalMinutes;
+        await this.plugin.saveSettings();
+        this.plugin.startAutoSync();
       })
     );
     new import_obsidian.Setting(containerEl).setName("\u6309\u516C\u4F17\u53F7\u521B\u5EFA\u5B50\u6587\u4EF6\u5939").setDesc("\u5F00\u542F\u540E\uFF0C\u6587\u7AE0\u5C06\u6309\u516C\u4F17\u53F7\u540D\u79F0\u4FDD\u5B58\u5728\u5BF9\u5E94\u7684\u5B50\u6587\u4EF6\u5939\u5185\uFF0C\u66F4\u65B9\u4FBF\u5206\u7C7B\u67E5\u627E\u3002").addToggle(

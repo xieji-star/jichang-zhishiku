@@ -9,10 +9,10 @@
       "Bash(bash .claude/hooks/kb-github-backup.sh)",
       "Bash(bash .claude/hooks/kb-temp-cleanup.sh)",
       "Bash(rm -rf \"F:/Programs/SimpleMindMap/\"*)",
-      "Bash(tar -xzf \"中间文件/thoughts-0.20.0.tar.gz\" -C \"F:/Programs/SimpleMindMap\")",
+      "Bash(tar -xzf \"资料库/中间文件/thoughts-0.20.0.tar.gz\" -C \"F:/Programs/SimpleMindMap\")",
       "Read(//f/Programs/SimpleMindMap/**)",
       "Bash(xargs echo \"剩余条目数:\")",
-      "Bash(rm -f \"中间文件/thoughts-0.20.0.tar.gz\")",
+      "Bash(rm -f \"资料库/中间文件/thoughts-0.20.0.tar.gz\")",
       "Bash(rm -f \"C:/Users/asus/AppData/Local/Temp/kb_shots/\"*)",
       "Bash(rmdir \"C:/Users/asus/AppData/Local/Temp/kb_shots/\")",
       "Bash([ -d \"$V/$p\" ])",
@@ -22,23 +22,17 @@
       "Bash(rm -f \"F:/_cjs_test/circuitjs/../circuitjs1\")",
       "Read(//f/_cjs_test/**)",
       "Bash(rm -rf \"F:/_kb_tmp\")",
-      "Read(//f/_kb_tmp/**)"
+      "Read(//f/_kb_tmp/**)",
+      "Bash(cd \"D:\\\\积昌的知识库\\\\总结好的大纲以及笔记\\\\学校\\\\科研\\\\学术裁缝\\\\第二篇论文\\\\初稿\" && rm -rf _refimg _word2pdf.vbs \"D:/_pv_in.docx\" \"D:/_pv_out.pdf\" 2>&1; echo \"--- 剩余内容 ---\"; ls -la)",
+      "Bash(cd \"D:\\\\积昌的知识库\\\\总结好的大纲以及笔记\\\\学校\\\\科研\\\\学术裁缝\\\\第二篇论文\\\\初稿\" && rm -rf _refimg _move_figs.py _word2pdf.vbs \"D:/_pv_in.docx\" \"D:/_pv_out.pdf\" 2>&1; ls -la | grep -E \"docx|img|vbs|py\")",
+      "Bash(cd \"D:\\\\积昌的知识库\\\\总结好的大纲以及笔记\\\\学校\\\\科研\\\\学术裁缝\\\\第二篇论文\\\\初稿\" && rm -f _gen_recovered.py _make_fig10_wide.py _swap_fig10.py _bak_full.docx _word2pdf.vbs _p10.png _p18.png _p19.png \"D:/_pv_in.docx\" \"D:/_pv_out.pdf\" && echo \"--- 初稿目录 ---\" && ls)",
+      "Bash(mkdir -p \"/d/积昌的知识库/资料库/中间文件/英语笔记/第6篇\")",
+      "Bash(rm -rf \"/d/积昌的知识库/资料库/中间文件/英语笔记/第6篇\"/*)",
+      "Bash(rm -f \"D:/积昌的知识库/资料库/中间文件/英语笔记/第9篇/_exr_pages\"/*)",
+      "Bash(rmdir \"D:/积昌的知识库/资料库/中间文件/英语笔记/第9篇/_exr_pages\")"
     ]
   },
   "hooks": {
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash \"${CLAUDE_PROJECT_DIR}/.claude/hooks/kb-maintenance-check.sh\"",
-            "shell": "bash",
-            "timeout": 30,
-            "statusMessage": "检查知识库自动维护周期"
-          }
-        ]
-      }
-    ],
     "PostToolUse": [
       {
         "matcher": "Edit|Write|MultiEdit",
@@ -84,7 +78,6 @@
     "JD深度剖析@skills-dir": true,
     "LLM知识库@skills-dir": true,
     "Markdown排版工具@skills-dir": true,
-    "企业微信总结@skills-dir": true,
     "会议笔记整理@skills-dir": true,
     "工作SOP与业务线整理@skills-dir": true,
     "技能健康检查@skills-dir": true,

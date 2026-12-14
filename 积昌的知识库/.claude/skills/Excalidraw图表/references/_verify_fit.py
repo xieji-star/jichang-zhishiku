@@ -55,11 +55,33 @@ def main():
     tmp = Path(__file__).parent / "_verify_fit.html"
     tmp.write_text(HTML, encoding="utf-8")
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        # --no-proxy-server：绕过 Windows 系统代理直连 esm.sh。
+        # 本机系统代理（127.0.0.1:7897）对 esm.sh 直接失败（curl 经代理返回 000），
+        # 直连反而 200；Chromium 默认继承系统代理 → 模块永远加载不下来。
+        browser = p.chromium.launch(headless=True, args=["--no-proxy-server"])
         page = browser.new_page(viewport={"width": 1600, "height": 2200})
         try:
-            page.goto(tmp.as_uri())
-            page.wait_for_function("window.__ready === true", timeout=120000)
+            # 境外 CDN 偶发抖动会让模块加载等到 120s 超时 → 重试即可自愈。
+            ready = False
+            for attempt in range(1, 4):
+                try:
+                    page.goto(tmp.as_uri())
+                    page.wait_for_function("window.__ready === true", timeout=120000)
+                    ready = True
+                    break
+                except Exception as e:
+                    print(f"[警告] 第 {attempt}/3 次加载超时：{type(e).__name__}: {e}",
+                          file=sys.stderr)
+                    try:
+                        page.close()   # 崩溃过的页 close() 会抛异常，别盖掉原始超时
+                    except Exception:
+                        pass
+                    page = browser.new_page(viewport={"width": 1600, "height": 2200})
+            if not ready:
+                print("ERROR: 连续 3 次都没能加载 excalidraw 模块——"
+                      "检查能否访问 https://esm.sh （代理/网络），再重跑本脚本。",
+                      file=sys.stderr)
+                sys.exit(1)
             res = page.evaluate("(s) => window.analyze(s)", scene)
         finally:
             browser.close()

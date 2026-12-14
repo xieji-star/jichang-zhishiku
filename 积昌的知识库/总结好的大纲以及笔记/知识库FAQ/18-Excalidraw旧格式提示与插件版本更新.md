@@ -112,7 +112,7 @@ compatibilityMode || new Notice(t$d("COMPATIBILITY_MODE"))
 
 **④ 旧格式文件结构**：标准 excalidraw.com 场景 JSON——`{type, version:2, source:"https://excalidraw.com", elements:[31], appState, files:{}}`。
 
-**⑤ 新格式文件结构**（对照插件自己写出的样本 `中间文件/Excalidraw/Drawing 2026-09-11 21.35.43.excalidraw.md`，570 字节）：
+**⑤ 新格式文件结构**（对照插件自己写出的样本 `资料库/中间文件/Excalidraw/Drawing 2026-09-11 21.35.43.excalidraw.md`，570 字节）：
 
 ```markdown
 ---

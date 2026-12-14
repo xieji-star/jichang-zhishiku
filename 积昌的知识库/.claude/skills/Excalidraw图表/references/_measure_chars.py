@@ -107,8 +107,30 @@ def main():
     tmp_html = Path(__file__).parent / "_measure_chars.html"
     tmp_html.write_text(HTML, encoding="utf-8")
 
+    def _fallback_chrome():
+        """headless_shell 缺失时，回退到完整版 Chromium 的 chrome.exe。"""
+        import glob
+        import os
+        base = os.path.expandvars(r"%LOCALAPPDATA%\ms-playwright")
+        cands = sorted(glob.glob(os.path.join(base, "chromium-*", "chrome-win64", "chrome.exe")))
+        return cands[-1] if cands else None
+
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        # --no-proxy-server：绕过 Windows 系统代理直连 esm.sh（系统代理对该 CDN 直接失败，
+        # 直连 200 且更快；Chromium 默认继承系统代理，导致模块加载超时）。
+        try:
+            browser = p.chromium.launch(headless=True, args=["--no-proxy-server"])
+        except Exception as e:
+            if "Executable doesn't exist" not in str(e):
+                raise
+            # 新版 Playwright 默认用 chromium_headless_shell，若该包没下全，
+            # 改用完整版 Chromium 直接启动（等价 headless）。
+            chrome = _fallback_chrome()
+            if not chrome:
+                raise
+            print(f"[提示] headless shell 缺失，回退完整 Chromium：{chrome}", file=sys.stderr)
+            browser = p.chromium.launch(headless=True, executable_path=chrome,
+                                        args=["--no-proxy-server"])
         page = browser.new_page(viewport={"width": 1200, "height": 400})
         try:
             # 页面要动态 import esm.sh 上的 excalidraw 包（约数 MB）并下载内嵌字体，

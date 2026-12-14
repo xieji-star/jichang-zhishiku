@@ -14,7 +14,7 @@ Read this file together with `.claude/CLAUDE.md`; when they conflict, the user's
 
 | 方法论层 (Methodology) | 本知识库落点 (In this vault) | 角色 (Role) |
 |---|---|---|
-| Raw sources（原始层） | `收件箱/`（含 `待整理/`、`飞书/<日期>/`） | 待整理的来源材料，LLM 读取后整理；可编辑（见 CLAUDE.md 权限规则） |
+| Raw sources（原始层） | `资料库/收件箱/`（含 `待整理/`、`飞书/<日期>/`） | 待整理的来源材料，LLM 读取后整理；可编辑（见 CLAUDE.md 权限规则） |
 | The wiki（wiki 层） | `自动维护知识库/` | LLM 维护的 markdown 页面：索引、日志、来源页、概念页、综合页。可自由修改 |
 | The schema（契约层） | `.claude/CLAUDE.md` + `LLM-WIKI-SCHEMA.md` | 规定结构、约定与工作流 |
 
@@ -42,7 +42,7 @@ Read this file together with `.claude/CLAUDE.md`; when they conflict, the user's
 ## 3. 工作流 / Workflows
 
 ### Ingest（摄入）
-1. 用户投入新来源（文件/链接/消息），放入 `收件箱/`；
+1. 用户投入新来源（文件/链接/消息），放入 `资料库/收件箱/`；
 2. LLM 读取来源（文本优先；图片单独查看补充上下文）；
 3. 与用户讨论要点（可选）；
 4. 在 `自动维护知识库/` 写入/更新页面：来源摘要页、相关概念页、索引 index.md；
@@ -76,6 +76,6 @@ Read this file together with `.claude/CLAUDE.md`; when they conflict, the user's
 
 ## 5. 维护纪律 / Maintenance Discipline
 
-- 只维护 `自动维护知识库/` 与 `收件箱/`；**不触碰** `已整理好的文件/`（除非用户明确指令）。
+- 只维护 `自动维护知识库/` 与 `资料库/收件箱/`；**不触碰** `已整理好的文件/`（除非用户明确指令）。
 - index.md 与 log.md 是 wiki 的骨架，任何写入/更新后必须同步维护二者。
 - 本 schema 本身与用户规则共同演进：发现不适用或更好的约定时，向用户提出并更新本文件。

@@ -6,10 +6,10 @@ tags:
   - AI编程
   - 终端工具
 source:
-  - "[[../总结好的大纲以及笔记/AI/Claude Code从0~1的入门/Claude Code 从 0 到 1 完全使用教程（Obsidian版）.md]]"
-  - "[[../总结好的大纲以及笔记/AI/Claude Code 入门与 GitHub 协作开发指南/Claude Code 入门与 GitHub 协作开发——完整使用指南（Obsidian版）.md]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/Claude Code从0~1的入门/Claude Code 从 0 到 1 完全使用教程（Obsidian版）.md]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/Claude Code 入门与 GitHub 协作开发指南/Claude Code 入门与 GitHub 协作开发——完整使用指南（Obsidian版）.md]]"
 created: 2026-07-11
-updated: 2026-07-11
+updated: 2026-11-26
 ---
 
 # Claude Code 完全使用指南
@@ -126,6 +126,9 @@ Claude Code（简称 CC）是 Anthropic 推出的终端交互式 AI 编程助手
 
 - [[wiki/AI与技术工具/GitHub协作开发]] — CC 与 GitHub 的协作流程
 - [[wiki/AI与技术工具/SKILL技能包]] — Skill 的深入解析与创建方法
+- [[总结好的大纲以及笔记/个人/技能/AI/概念/逆向工程/2026-11-02-我们来到了每个人都能破解的时代？/2026-11-02-我们来到了每个人都能破解的时代？|我们来到了每个人都能破解的时代？（REA 与逆向工程）]] — REA 接入 Claude Code 等 AI 编程工具做逆向的案例
+- [[2026-11-05-【全网最全】DeepSeek Harness超详细教程！50分钟吃透DSH，让SuperAgent给你干活！|DeepSeek Harness 超详细教程]] — 国产同类桌面端智能体：四种模式、四档权限与八条斜杠指令，可与 CC 的权限模式对照
+- [[Claude 防封保号指南——2026 最新风控机制与应对策略|Claude 防封保号指南（2026）]] — 账号风控四类信号（IP / 设备指纹 / 支付 / 时区）、保号四件事与申诉退款流程；用中转跑 Claude Code 的读者尤其要看
 
 ## 待深入
 

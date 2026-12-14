@@ -15,7 +15,17 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import tempfile
 from pathlib import Path
+
+
+def _profile_dir() -> Path:
+    """Chromium 持久化 profile 目录（用于缓存 esm.sh 上的 excalidraw 模块图）。"""
+    here = Path(__file__).resolve()
+    for parent in here.parents:
+        if (parent / "资料库" / "中间文件").is_dir():
+            return parent / "资料库" / "中间文件" / "缓存" / "playwright-profile"
+    return Path(tempfile.gettempdir()) / "excalidraw-chrome-profile"
 
 
 def validate_excalidraw(data: dict) -> list[str]:
@@ -121,20 +131,60 @@ def render(
 
     template_url = template_path.as_uri()
 
-    with sync_playwright() as p:
-        try:
-            browser = p.chromium.launch(headless=True)
-        except Exception as e:
-            if "Executable doesn't exist" in str(e) or "browserType.launch" in str(e):
-                print("ERROR: Chromium not installed for Playwright.", file=sys.stderr)
-                print("Run: cd .claude/skills/Excalidraw图表/references && uv run playwright install chromium", file=sys.stderr)
-                sys.exit(1)
-            raise
+    def _fallback_chrome():
+        """headless_shell 缺失时，回退到完整版 Chromium 的 chrome.exe。"""
+        import glob
+        import os
+        base = os.path.expandvars(r"%LOCALAPPDATA%\ms-playwright")
+        cands = sorted(glob.glob(os.path.join(base, "chromium-*", "chrome-win64", "chrome.exe")))
+        return cands[-1] if cands else None
 
-        page = browser.new_page(
+    with sync_playwright() as p:
+        launch_kwargs = dict(
+            user_data_dir=str(_profile_dir()),
+            headless=True,
+            args=["--no-proxy-server"],
             viewport={"width": vp_width, "height": vp_height},
             device_scale_factor=scale,
         )
+        try:
+            # ① --no-proxy-server：绕过 Windows 系统代理直连 esm.sh。
+            #    本机系统代理（127.0.0.1:7897）对 esm.sh 直接失败（curl 经代理返回 000），
+            #    直连反而 200；Chromium 默认继承系统代理 → 模块永远加载不下来。
+            # ② 持久化 profile：@excalidraw 模块图有几十个子请求，每次冷启动都要重下，
+            #    单页耗时常逼近 120s 上限；复用 profile 后命中 HTTP 缓存，逐页渲染快一个量级。
+            ctx = p.chromium.launch_persistent_context(**launch_kwargs)
+        except Exception as e:
+            msg = str(e)
+            # 同一 profile 目录不能被两个进程同时占用（ProcessSingleton 锁），
+            # 这是并发渲染的常见冲突，与"浏览器没装"无关，别误报。
+            if "ProcessSingleton" in msg or "SingletonLock" in msg:
+                print("ERROR: Chromium profile 正被另一个进程占用——"
+                      f"{_profile_dir()}\n       等其它渲染结束后重跑本脚本。", file=sys.stderr)
+                sys.exit(1)
+            if "Executable doesn't exist" in msg:
+                # 新版 Playwright 默认用 chromium_headless_shell；该包缺失时
+                # 回退到完整版 Chromium 直接启动（等价 headless）。
+                chrome = _fallback_chrome()
+                if chrome:
+                    print(f"[提示] headless shell 缺失，回退完整 Chromium：{chrome}",
+                          file=sys.stderr)
+                    ctx = p.chromium.launch_persistent_context(
+                        executable_path=chrome, **launch_kwargs)
+                else:
+                    print("ERROR: Chromium not installed for Playwright.", file=sys.stderr)
+                    print("Run: cd .claude/skills/Excalidraw图表/references && "
+                          "uv run python -m playwright install chromium", file=sys.stderr)
+                    sys.exit(1)
+            elif "browserType.launch" in msg:
+                print("ERROR: Chromium not installed for Playwright.", file=sys.stderr)
+                print("Run: cd .claude/skills/Excalidraw图表/references && "
+                      "uv run python -m playwright install chromium", file=sys.stderr)
+                sys.exit(1)
+            else:
+                raise
+
+        page = ctx.new_page()
 
         try:
             # Load the template.
@@ -151,10 +201,13 @@ def render(
                 except Exception as e:
                     print(f"[警告] 第 {attempt}/3 次加载模板模块超时：{type(e).__name__}: {e}",
                           file=sys.stderr)
-                    page = browser.new_page(
-                        viewport={"width": vp_width, "height": vp_height},
-                        device_scale_factor=scale,
-                    )
+                    # 先关掉卡住的旧页再开新页，避免累积 ~300MB/次。
+                    # 崩溃过的页调 close() 本身会抛异常，不能让它盖掉原始超时错误。
+                    try:
+                        page.close()
+                    except Exception:
+                        pass
+                    page = ctx.new_page()
             if not ready:
                 print("ERROR: 连续 3 次都没能加载 excalidraw 模块——"
                       "检查能否访问 https://esm.sh （代理/网络）后重跑本脚本。", file=sys.stderr)
@@ -184,7 +237,7 @@ def render(
 
             svg_el.screenshot(path=str(output_path))
         finally:
-            browser.close()
+            ctx.close()
 
     return output_path
 

@@ -7,8 +7,8 @@ tags:
   - 版本管理
   - 协作开发
 source:
-  - "[[../总结好的大纲以及笔记/AI/Claude Code 入门与 GitHub 协作开发指南/Claude Code 入门与 GitHub 协作开发——完整使用指南（Obsidian版）.md]]"
-  - "[[../总结好的大纲以及笔记/知识库FAQ/12-GitHub推送被Secret-Scanning拦截（快照含API密钥）.md]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/Claude Code 入门与 GitHub 协作开发指南/Claude Code 入门与 GitHub 协作开发——完整使用指南（Obsidian版）.md]]"
+  - "[[总结好的大纲以及笔记/知识库FAQ/12-GitHub推送被Secret-Scanning拦截（快照含API密钥）.md]]"
 created: 2026-07-11
 updated: 2026-08-24
 ---
@@ -61,7 +61,7 @@ git config --global https.proxy http://127.0.0.1:7890
 
 ### 🚨 推送被 Secret Scanning 拦截（GH013）
 
-> 2026-08-23 知识库例行上传 GitHub 时 `git push origin main` 被远端整体拒绝的真实报错。完整档案：[[../总结好的大纲以及笔记/知识库FAQ/12-GitHub推送被Secret-Scanning拦截（快照含API密钥）.md]]
+> 2026-08-23 知识库例行上传 GitHub 时 `git push origin main` 被远端整体拒绝的真实报错。完整档案：[[总结好的大纲以及笔记/知识库FAQ/12-GitHub推送被Secret-Scanning拦截（快照含API密钥）.md]]
 
 **现象**：仓库启用了 **Secret Scanning 推送保护**，`git push` 返回 `GH013: Repository rule violations`，推送被整体拒绝（快照里混入了真实 API 密钥）。
 

@@ -18,7 +18,7 @@
     {
       "id": 3,
       "name": "检查特定skill的SKILL.md",
-      "prompt": "帮我看看 .claude/skills/企业微信总结/ 这个 skill 的 SKILL.md 文件格式是否正确，能不能正常调用。",
+      "prompt": "帮我看看 .claude/skills/提示词优化专家/ 这个 skill 的 SKILL.md 文件格式是否正确，能不能正常调用。",
       "expected_output": "检查该 SKILL.md 的 YAML frontmatter 完整性（name、description），报告检查结果",
       "files": []
     }

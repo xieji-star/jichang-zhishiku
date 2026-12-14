@@ -1,6 +1,6 @@
 ---
-title: "AI概念速查"
-category: "AI与技术工具"
+title: AI概念速查
+category: AI与技术工具
 tags:
   - Claude Code
   - Codex
@@ -9,11 +9,11 @@ tags:
   - 概念
   - 计费
 source:
-  - "[[总结好的大纲以及笔记/技能/AI/概念/Claude Code 与 Codex 对比.md]]"
-  - "[[总结好的大纲以及笔记/技能/AI/概念/Claude Code中Hook的概念.md]]"
-  - "[[总结好的大纲以及笔记/技能/AI/概念/Codex的5.6三大旗舰模型差异.md]]"
-  - "[[总结好的大纲以及笔记/技能/AI/概念/Token的计费方式以及如何更好的省Token.md]]"
-  - "[[总结好的大纲以及笔记/技能/AI/概念/json含义详解.md]]"
+  - "[[Claude Code 与 Codex 对比]]"
+  - "[[Claude Code中Hook的概念]]"
+  - "[[Codex的5.6三大旗舰模型差异]]"
+  - "[[Token的计费方式以及如何更好的省Token]]"
+  - "[[json含义详解]]"
 created: 2026-08-13
 updated: 2026-08-24
 ---
@@ -82,7 +82,7 @@ Codex 5.6 版本按模型能力划分为三个旗舰档位：
 
 ### JSON 概念
 
-**JSON**（JavaScript Object Notation，JavaScript 对象表示法）是互联网上使用最广泛的数据交换格式——轻量、与语言无关、人类可读机器可解析。来源：[[总结好的大纲以及笔记/技能/AI/概念/json含义详解.md]]
+**JSON**（JavaScript Object Notation，JavaScript 对象表示法）是互联网上使用最广泛的数据交换格式——轻量、与语言无关、人类可读机器可解析。来源：[[json含义详解]]
 
 | 要点 | 说明 |
 |------|------|

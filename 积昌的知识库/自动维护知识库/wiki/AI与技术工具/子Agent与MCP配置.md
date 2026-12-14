@@ -12,8 +12,8 @@ tags:
   - 插件
   - Cookbook
 source:
-  - "[[../总结好的大纲以及笔记/AI/Claude Code打造AI秘书团/Claude Code打造AI秘书团.md]]"
-  - "[[../中间文件/lark-resources/备忘录文档_202607140043.pdf]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/Claude Code打造AI秘书团/Claude Code打造AI秘书团.md]]"
+  - "[[../资料库/中间文件/lark-resources/备忘录文档_202607140043.pdf]]"
 created: 2026-07-11
 updated: 2026-07-11
 ---
@@ -257,6 +257,10 @@ Cookbook 是为 Agent 设定的 **自动触发器（Auto-trigger）**——当�
 - [[wiki/AI与技术工具/GitHub协作开发]] — GitHub 协作开发流程
 - [[wiki/AI与技术工具/SKILL技能包]] — SKILL 技能包定义与使用
 - [[wiki/AI与技术工具/Codex模型配置]] — Codex 模型配置与 API 设置
+- [[总结好的大纲以及笔记/个人/技能/AI/概念/逆向工程/2026-11-02-我们来到了每个人都能破解的时代？/2026-11-02-我们来到了每个人都能破解的时代？|我们来到了每个人都能破解的时代？（REA 与逆向工程）]] — REA 通过 MCP 把逆向工具接入 AI 编程工具的案例
+- [[2026-11-05-【全网最全】DeepSeek Harness超详细教程！50分钟吃透DSH，让SuperAgent给你干活！|DeepSeek Harness 超详细教程]] — 另一条「一切皆插件」的智能体路线：内置插件、社区插件与插件市场的三种安装方式
+- [[总结好的大纲以及笔记/个人/技能/AI/Google账号/Antigravity/2026-11-30-Antigravity 必装插件合集（Gemini 4 效率增强）/2026-11-30-Antigravity 必装插件合集（Gemini 4 效率增强）|Antigravity 必装插件合集（Gemini 4 效率增强）]] — GravityPort 素材管理插件通过 MCP 挂载到 Antigravity / Claude Code 的实战案例
+- [[总结好的大纲以及笔记/个人/技能/AI/Google账号/Antigravity/2026-11-30-超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1/2026-11-30-超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1|超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1]] — Editroom 剪辑软件通过 40+ 本地 stdio MCP 按钮实现 10 光标并发自动剪辑的实战案例
 
 ## 待深入
 

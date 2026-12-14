@@ -42,14 +42,14 @@
 
 ## 源文件目录存储规则 / Source Files Storage Rule
 
-- 知识库根目录下的 `源文件/` 是用户主动保存**原始资料**（图片、PDF 等）的固定目录，由用户手动管理。
-  (The `源文件/` folder at the vault root is the fixed location where the user manually stores raw source materials — images, PDFs, etc.)
-- `源文件/图片/`：存放各类原始图片（截图、照片、素材图等）。
-  (`源文件/图片/` stores raw images — screenshots, photos, material images, etc.)
-- `源文件/pdf文件/`：存放原始 PDF，**主要是课堂/会议纪要类文档**（课堂笔记、会议纪要、讲义等）。
-  (`源文件/pdf文件/` stores raw PDFs, primarily classroom/meeting-minutes documents — lecture notes, meeting minutes, handouts, etc.)
-- 收到需要存档的原始图片 / PDF 时，默认存放位置分别为 `源文件/图片/` 与 `源文件/pdf文件/`。
-  (When archiving new raw images / PDFs, the default storage locations are `源文件/图片/` and `源文件/pdf文件/` respectively.)
+- 知识库 `资料库/源文件/` 是用户主动保存**原始资料**（图片、PDF 等）的固定目录，由用户手动管理。
+  (The `资料库/源文件/` folder in the vault is the fixed location where the user manually stores raw source materials — images, PDFs, etc.)
+- `资料库/源文件/图片/`：存放各类原始图片（截图、照片、素材图等）。
+  (`资料库/源文件/图片/` stores raw images — screenshots, photos, material images, etc.)
+- `资料库/源文件/pdf文件/`：存放原始 PDF，**主要是课堂/会议纪要类文档**（课堂笔记、会议纪要、讲义等）。
+  (`资料库/源文件/pdf文件/` stores raw PDFs, primarily classroom/meeting-minutes documents — lecture notes, meeting minutes, handouts, etc.)
+- 收到需要存档的原始图片 / PDF 时，默认存放位置分别为 `资料库/源文件/图片/` 与 `资料库/源文件/pdf文件/`。
+  (When archiving new raw images / PDFs, the default storage locations are `资料库/源文件/图片/` and `资料库/源文件/pdf文件/` respectively.)
 - 这两个目录属于**保留目录**：处理时默认只读取使用，**不主动删除、移动或重命名**其中内容；如需整理归档（如把纪要 PDF 提炼为笔记），须先征得用户同意。
   (These two directories are KEEP directories: treat their contents as read-only by default — do NOT delete, move, or rename them; when organizing/archiving (e.g. distilling a minutes PDF into notes), obtain user consent first.)
 
@@ -131,8 +131,8 @@
 
 ## 飞书收集箱落盘规则 / Feishu Inbox Storage Rule
 
-- 飞书助手（feishu-assistant 技能）收集的内容默认落盘：原始存档到 `收件箱/飞书/<日期>/`，整理后的笔记到 `已整理好的文件/飞书收集/`。
-  (Content collected via the feishu-assistant skill defaults to: raw archive under `收件箱/飞书/<日期>/`, organized notes under `已整理好的文件/飞书收集/`.)
+- 飞书助手（feishu-assistant 技能）收集的内容默认落盘：原始存档到 `资料库/收件箱/飞书/<日期>/`，整理后的笔记到 `已整理好的文件/飞书收集/`。
+  (Content collected via the feishu-assistant skill defaults to: raw archive under `资料库/收件箱/飞书/<日期>/`, organized notes under `已整理好的文件/飞书收集/`.)
 - 当用户说"整理飞书"、"导入飞书消息"、"收件箱"等指令时，默认走 feishu-assistant 技能流程。
   (When the user says "整理飞书" / "导入飞书消息" / "收件箱" or similar, default to the feishu-assistant skill workflow.)
 
@@ -165,7 +165,7 @@
   (GitHub repository URL: `https://github.com/xieji-star/jichang-zhishiku`.)
 - **触发周期**：每周一将知识库**增量**上传至 GitHub；若距上次上传已 ≥ 7 天也会自动触发。由 `UserPromptSubmit` hook（`.claude/hooks/kb-maintenance-check.sh`）在每天最新一条消息到达时，自动读取当前时间（精确到分钟，**仅获取一条时间记录**，其余字段均由该记录派生）并比对根目录标记文件 `.last-github-backup`，到期即提示执行。
   (Schedule: incrementally upload the knowledge base to GitHub every Monday; also auto-trigger when ≥7 days since the last upload. A UserPromptSubmit hook reads the current time, compares against the root marker `.last-github-backup`, and prompts execution when due.)
-- **备份范围（固定）**：仅备份以下条目——`.claude`、`.claudian`、`.obsidian`、`AGENTS.md`、`CLAUDE.md`、`总结好的大纲以及笔记`、`自动维护知识库`；**不备份** `lark-resources`、`lark-im-resources`、`wecom-resources`、`飞书智能助手`、`微信智能助手`、`收件箱` 等大体积/临时资源目录。
+- **备份范围（固定）**：仅备份以下条目——`.claude`、`.claudian`、`.obsidian`、`AGENTS.md`、`CLAUDE.md`、`总结好的大纲以及笔记`、`自动维护知识库`；**不备份** `lark-resources`、`lark-im-resources`、`飞书智能助手`、`收件箱` 等大体积/临时资源目录。
   (Backup scope (fixed): only the entries above are backed up; large/temp resource directories are excluded.)
 - **敏感内容自动排除（安全）**：备份脚本会自动排除含真实 API 密钥 / 运行态数据的路径，防止密钥进入公开仓库——`.claudian/sessions/`（Claude 会话运行态，含对话记录与密钥）、`总结好的大纲以及笔记/实习就业/创业黑马——数智科技部门/全自动爬取短视频、推文爆款程序/本地部署短视频分析程序介绍文档.md`（含 DeepSeek/APIZERO 密钥）、`自动维护知识库/.obsidian/plugins/infio-copilot/data.json`（含多套 LLM 服务商密钥）。新增含密钥文件时需同步更新脚本中的 `ROBO_EXTRA`/`CLEANUP` 排除表。
   (Security: the backup script auto-excludes paths containing real API keys or runtime data — `.claudian/sessions/`, the video-analysis note containing DeepSeek/APIZERO keys, and the infio-copilot plugin config. Add new secret-bearing files to the script's ROBO_EXTRA/CLEANUP exclusion table.)
@@ -257,6 +257,35 @@
 - 执行过程中若发现规则与指令存在冲突，必须立即停下来向用户询问澄清，不得擅自选择执行方式。
   (If a conflict between the rules and an instruction is found during execution, stop immediately and ask the user to clarify — never decide on your own how to proceed.)
 
+## 中间文件统一存放目录规则（硬性规则，2026-10-05 新增）/ Unified Intermediate-File Directory Rule (Hard Rule, added 2026-10-05)
+
+- **所有中间文件一律临时集中存放到 `D:\积昌的知识库\资料库\中间文件\` 下，禁止再散落在知识库根目录或各内容目录中。**
+  (ALL intermediate files must be temporarily stored centrally under `D:\积昌的知识库\资料库\中间文件\`; never leave them scattered across the vault root or content folders again.)
+- **分类存放（按文件类型，便于随时定位）**——在 `资料库/中间文件/` 下按类型建立子目录：
+  (Classified storage (by file type, for quick lookup) — build type-based subdirectories under `资料库/中间文件/`:)
+
+  | 子目录 | 存放内容 | 典型后缀 / 形式 |
+  |:------:|:---------|:---------------:|
+  | `脚本/` | 临时脚本 | `.py` `.js` `.vbs` `.sh` `.ps1` `.bat` |
+  | `文本/` | 提取/转写文本、OCR 文本、数据 dump | `.txt` `.json` |
+  | `网页/` | 临时网页 / 页面快照 | `.html` |
+  | `压缩包/` | 临时压缩包 | `.zip` |
+  | `日志/` | 构建 / 中间日志 | `.log` |
+  | `缓存/` | Python 编译缓存等 | `__pycache__/` |
+  | `备份/` | 临时备份文件夹 | `_*_bak/`、`*_backup/` |
+  | `提取目录/` | 解压 / 提取出来的中间文件夹 | `_converted/`、`_extracted/`、`_exp_txt/` 等 |
+  | `图片/` | 图片中间产物文件夹 | `_wx/` 等 |
+  | `构建残留/` | 编译构建残留 | `.aux` `.out` `.toc` 等 |
+
+- **未覆盖类型自行扩展**：如遇上表未覆盖的中间文件类型，可在 `资料库/中间文件/` 下**按类型继续新建子目录**，保持"一类型一目录"。
+  (Uncovered types: create further type-based subdirectories under `资料库/中间文件/` as needed — keep "one type per directory".)
+- **固定子目录不得改动**：`资料库/中间文件/lark-resources`、`资料库/中间文件/lark-im-resources` 为飞书上传落盘目录，被其他规则与清理 hook 引用，**禁止改名或移动**。
+  (Fixed subdirs: `lark-resources`, `lark-im-resources` are Feishu upload landing dirs referenced by other rules and the cleanup hook — never rename or move them.)
+- **记录来源清单**：每次批量归档后，在 `资料库/中间文件/来源清单.md` 中记录「原路径 → 现位置」映射，便于随时还原。
+  (Manifest: after each batch archive, record the "original path → current location" mapping in `资料库/中间文件/来源清单.md` for easy restoration.)
+- **配套说明**：本规则与「中间文件清理规则」「中间文件自动清理规则（Hook 驱动）」配套——**产生的中间文件先存到 `资料库/中间文件/` 的分类目录**（本规则），**到期后按清理规则删除或保留**（清理规则）。当前清理 hook（`.claude/hooks/kb-temp-cleanup.sh`）只清理根目录与 `lark-*` 的固定模式，**不会**触碰上述分类子目录。
+  (Works with the Cleanup rules: produce intermediate files into the classified subdirs here; cleanup/deletion follows the cleanup rules. The current hook only cleans root-level `lark-*` fixed patterns — it does NOT touch the classified subdirs.)
+
 ## 中间文件清理规则 / Temporary File Cleanup Rule
 
 - 当任务执行过程中产生中间文件时，任务结束后，如果这些中间文件已没有用处，必须将其删除，避免占用磁盘空间。
@@ -300,16 +329,16 @@
   (Cleanup scope (fixed):)
   1. **知识库根目录临时/测试文件**：`_*.txt`、`_test_*.pdf`、`_test_*.png`、`临时_*`（含 `临时_*.png`/`临时_*.txt`/`临时_*.md` 等任意扩展名）、`_preview_bg/` 等调试输出与测试产物；
   2. **根目录损坏/重复/临时文件**：`F:积昌的知识库`（损坏路径文件）、`积昌的知识库 - 副本_update_doc_*.py`（临时脚本）、`积昌的知识库 - 副本总结好的大纲*`（命名错误的重名 .md）、`.yolov8m-seg.pt.*.part`（未完成的模型下载）；
-  3. **`中间文件/lark-resources` 中间产物**：`_*.png`（认证/配置二维码）、`学员案例提取/`、`学员案例打包文件/`、`群消息图片/`、`近期爆款-3人小组.txt`、`近期爆款-可读版.txt`；
-  4. **`中间文件/lark-im-resources` 下载/转换中间文件**：目录下所有文件（`*_converted.jpg` 转换产物、下载的原始图片等），**保留空目录**；
-  5. **图片中间产物文件夹（全库范围，`_*img` 模式）**：任何位置以 `_` 开头且以 `img` 结尾的文件夹——如 `_pdf_img`（读取/处理 PDF 时生成的逐页转图 `page-*.png`）、`_sany_img`（处理三一等材料时下载/提取的图片 `img_*.png`）——纯中间产物，无笔记引用，可随时由源文件重新生成，会话结束后一律自动删除（`源文件/` 保留目录除外）；
-     (5. Image intermediate folders (vault-wide, `_*img` pattern): any folder starting with `_` and ending with `img` anywhere — e.g. `_pdf_img` (per-page PNG renders `page-*.png` generated when reading/processing a PDF) and `_sany_img` (images `img_*.png` downloaded/extracted while processing Sany materials) — pure intermediate artifacts with no note references, always regenerable from source files; auto-deleted at session end (except inside the `源文件/` keep directory).)
+  3. **`资料库/中间文件/lark-resources` 中间产物**：`_*.png`（认证/配置二维码）、`学员案例提取/`、`学员案例打包文件/`、`群消息图片/`、`近期爆款-3人小组.txt`、`近期爆款-可读版.txt`；
+  4. **`资料库/中间文件/lark-im-resources` 下载/转换中间文件**：目录下所有文件（`*_converted.jpg` 转换产物、下载的原始图片等），**保留空目录**；
+  5. **图片中间产物文件夹（全库范围，`_*img` 模式）**：任何位置以 `_` 开头且以 `img` 结尾的文件夹——如 `_pdf_img`（读取/处理 PDF 时生成的逐页转图 `page-*.png`）、`_sany_img`（处理三一等材料时下载/提取的图片 `img_*.png`）——纯中间产物，无笔记引用，可随时由源文件重新生成，会话结束后一律自动删除（`资料库/源文件/` 保留目录除外）；
+     (5. Image intermediate folders (vault-wide, `_*img` pattern): any folder starting with `_` and ending with `img` anywhere — e.g. `_pdf_img` (per-page PNG renders `page-*.png` generated when reading/processing a PDF) and `_sany_img` (images `img_*.png` downloaded/extracted while processing Sany materials) — pure intermediate artifacts with no note references, always regenerable from source files; auto-deleted at session end (except inside the `资料库/源文件/` keep directory).)
 - **保留对象（禁止删除）**：
   (Keep list — never delete:)
-  - `中间文件/lark-resources/数字人口播脚本发音处理.html`（TTS 纠错工具，SOP/业务文档在用）；
+  - `资料库/中间文件/lark-resources/数字人口播脚本发音处理.html`（TTS 纠错工具，SOP/业务文档在用）；
   - 根目录标记文件 `.last-github-backup` / `.last-wiki-maintain` / `.last-maintenance-prompt`；
-  - 所有已整理笔记、技能、配置、`收件箱`、`已整理好的文件`、`自动维护知识库`、`源文件/`（用户原始资料目录）。
-- **政策说明**：本规则**取代**此前「飞书/IM 资源文件处理完成后不清理」的默认策略——`中间文件/lark-resources` 与 `中间文件/lark-im-resources` 视为**中间/暂存目录**，其中出现的下载/转换中间产物在会话结束后一律自动清理；但仅清理上列已知中间文件模式，**不**对 `中间文件/lark-resources` 做全量清空，未列入清理范围的文件（如新上传待用的业务文件）仍会保留。
+  - 所有已整理笔记、技能、配置、`收件箱`、`已整理好的文件`、`自动维护知识库`、`资料库/源文件/`（用户原始资料目录）。
+- **政策说明**：本规则**取代**此前「飞书/IM 资源文件处理完成后不清理」的默认策略——`资料库/中间文件/lark-resources` 与 `资料库/中间文件/lark-im-resources` 视为**中间/暂存目录**，其中出现的下载/转换中间产物在会话结束后一律自动清理；但仅清理上列已知中间文件模式，**不**对 `资料库/中间文件/lark-resources` 做全量清空，未列入清理范围的文件（如新上传待用的业务文件）仍会保留。
   (Policy note: this rule supersedes the previous "do not clean Feishu/IM resource files after processing" default — `lark-resources` and `lark-im-resources` are treated as staging directories whose intermediate artifacts are auto-cleaned at session end; only the listed intermediate patterns are cleaned, the directory is NOT wiped wholesale, and unlisted files (e.g. newly uploaded business files still in use) are kept.)
 
 ## Obsidian 仿真图尺寸规范（永久默认）/ Obsidian Simulation-Figure Size Standard (Permanent Default)

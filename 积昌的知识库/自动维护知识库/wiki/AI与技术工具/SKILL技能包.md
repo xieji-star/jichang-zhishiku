@@ -1,13 +1,13 @@
 ---
-title: "SKILL 技能包"
-category: "AI与技术工具"
+title: SKILL 技能包
+category: AI与技术工具
 tags:
   - Skill
   - Agent
   - 按需加载
   - ClaudeCode
 source:
-  - "[[../总结好的大纲以及笔记/AI/SKILL的定义以及使用/SKILL的定义以及使用.md]]"
+  - "[[SKILL的定义以及使用]]"
 created: 2026-07-11
 updated: 2026-07-11
 ---
@@ -113,6 +113,10 @@ my-skill/
 ## 关联页面
 
 - [[wiki/AI与技术工具/Claude Code]] — Skill 的运行环境与触发机制
+- [[总结好的大纲以及笔记/常用工具/电脑清理开源skill]] — 用 Agent Skill 替代传统清理软件的实战案例（卡兹克「清理垃圾.skill」）
+- [[总结好的大纲以及笔记/个人/技能/AI/Google账号/Antigravity/2026-11-30-Antigravity 必装插件合集（Gemini 4 效率增强）/2026-11-30-Antigravity 必装插件合集（Gemini 4 效率增强）|Antigravity 必装插件合集（Gemini 4 效率增强）]] — Antigravity 生态中的效率插件与配置实践
+- [[总结好的大纲以及笔记/个人/技能/AI/Google账号/Antigravity/2026-11-30-超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1/2026-11-30-超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1|超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1]] — 项目级安装 `vibe-motion/skills` 与 `gbro-collage-broll` 等视频剪辑 Skill 的实战案例
+- [[2026-08-05-Codex + Obsidian 公众号创作工作流（WeSight 开源插件）|Codex + Obsidian 公众号创作工作流（WeSight 开源插件）]] — WeSight 插件集成排版 Skill、标题 Skill 与数据分析 Skill 的实战案例
 
 ## 待深入
 

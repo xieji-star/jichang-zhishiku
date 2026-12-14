@@ -24,6 +24,7 @@ description: 修复知识库（Obsidian vault）使用中出现的各种报错�
 | 国外网站访问慢 / 浏览器慢 / 网络延迟大 / Codex正常但外网慢 / 打开国外网站卡 | `06-国外网站访问慢但Codex正常.md` | 代理分流问题：所有国外流量（浏览器+Codex）共用一个慢速"保 Codex 节点"（美国-IEPL 02），浏览器重页面被拖垮而 Codex 轻量流量无感；处置=OpenAI 域名走美国节点、其余走香港快节点 |
 | Codex stream disconnected / 403 拦截页 / 出口IP风控 | `04-Codex桌面端反复重新连接.md` | Codex 故障档案：DNS 污染 + 出口 IP 被 Cloudflare 风控 + 节点可用性速查表（美国-IEPL 02 是唯一放行节点） |
 | Vortex 被切 direct / 隧道未建立 / 全站被墙 | `05-Codex网络故障-青旅环境.md` | 代理客户端被切到 direct 模式 + TUN 关闭，mixed-port 变成"直连放大器"；处置=`PATCH /configs {"mode":"rule"}` 并查配置文件 mode |
+| `TYPE_E_CANTLOADLIBRARY` / `-2147312566` / `0x80029C4A` / 加载类型库时出错 / makepy / Word 自动化突然全挂 | `31-Word自动化报错TYPE_E_CANTLOADLIBRARY（makepy早期绑定缓存失效）.md` | pywin32 的 makepy 早期绑定缓存（`%TEMP%\gen_py`）失效；**清缓存即恢复**，勿重装 Office、勿改 EnsureDispatch、勿在注册表上打转 |
 | 其他未收录报错 | 无对应文档 | 走完整三层诊断，修复后按第六步落盘（新建文档） |
 
 3. 复现报错：用与用户相同的操作尝试读取报错对象，拿到**精确的报错原文**。

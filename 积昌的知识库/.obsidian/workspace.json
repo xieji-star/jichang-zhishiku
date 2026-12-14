@@ -1,124 +1,92 @@
 {
   "main": {
-    "id": "c0ba5ccb7ecad741",
+    "id": "1870058035325951",
     "type": "split",
     "children": [
       {
-        "id": "2914b6f74eb29ba9",
+        "id": "db67814cd7681c1c",
         "type": "tabs",
         "children": [
           {
-            "id": "40dfd4b1cf48f484",
+            "id": "b7fb564b92d67505",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "image",
               "state": {
-                "file": "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/参考文章/基准模型A/四区/四区1.甲壳素基高吸水树脂.JPolymEnviron.OA.pdf"
+                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/JD原始截图/嘉立创——产品运营_完整JD.jpg"
               },
-              "icon": "lucide-file-text",
-              "title": "四区1.甲壳素基高吸水树脂.JPolymEnviron.OA"
+              "icon": "lucide-image",
+              "title": "嘉立创——产品运营_完整JD"
             }
           },
           {
-            "id": "4b4e5dca94f4e563",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "总结好的大纲以及笔记/学校/课程/英语/第3篇短文-举重奶奶的逆龄人生（旁批笔记）.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "第3篇短文-举重奶奶的逆龄人生（旁批笔记）"
-            }
-          },
-          {
-            "id": "53daa54d22c8f511",
+            "id": "246bd926f4566509",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "微信公众号文章/机器之心/2026-07-21 - 去年冠军拿下融资、论文和专利，今年轮到你放「码」过来.md",
+                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/简历素材库/简历材料_字节跳动_新媒体运营.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-07-21 - 去年冠军拿下融资、论文和专利，今年轮到你放「码」过来"
+              "title": "简历材料_字节跳动_新媒体运营"
             }
           },
           {
-            "id": "16fa369eaa0d5545",
+            "id": "ade650ea8a6cfdd4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/方法章初稿（Materials and Methods）.md",
+                "file": "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-08-分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍/2026-12-08-分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "方法章初稿（Materials and Methods）"
+              "title": "2026-12-08-分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍"
             }
           },
           {
-            "id": "878336c37e03c80a",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/报名的成员的简历库/檀枭求职简历.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "檀枭求职简历"
-            }
-          },
-          {
-            "id": "7f31c9bb57b702db",
+            "id": "e179a3d9a40811e9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/方法章初稿（Materials and Methods）.md",
+                "file": "总结好的大纲以及笔记/浪尖训练营/实习训练营/实习训练营2.0/01.第一节：赋能启动课/01.第一节：赋能启动课（精简版）.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "方法章初稿（Materials and Methods）"
+              "title": "01.第一节：赋能启动课（精简版）"
             }
           },
           {
-            "id": "ab38675380fe4350",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/落选/黑龙江大学机电工程学院-机械设计制造及其自动化+俄语-刘轶男.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "黑龙江大学机电工程学院-机械设计制造及其自动化+俄语-刘轶男"
-            }
-          },
-          {
-            "id": "4afa8149ee5b8a1a",
+            "id": "f40131ba16f48935",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "总结好的大纲以及笔记/学校/科研/学术裁缝/概念/图书馆订阅与论文获取权限.md",
+                "file": "资料库/微信公众号文章/数字生命卡兹克/2026-12-10 - 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-10 - 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。"
+            }
+          },
+          {
+            "id": "fd185a055977327b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-04-AI 已经能「开盒」所有人/2026-12-04-AI 已经能「开盒」所有人.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "图书馆订阅与论文获取权限"
-            }
-          },
-          {
-            "id": "fbbd1b4d6d001506",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "title": "2026-12-04-AI 已经能「开盒」所有人"
             }
           }
         ],
@@ -128,15 +96,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "39f9b1aeb73e868a",
+    "id": "77e0355c025ae13a",
     "type": "split",
     "children": [
       {
-        "id": "45e59219ee18b3d6",
+        "id": "759ba533a22560b1",
         "type": "tabs",
         "children": [
           {
-            "id": "d6d1f25dcf1b4a11",
+            "id": "986cbfbd904a3286",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -151,7 +119,7 @@
             }
           },
           {
-            "id": "b77dc6cf9fa45c10",
+            "id": "c11d1713dbdfa7b2",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -168,7 +136,7 @@
             }
           },
           {
-            "id": "4719435c24d1d122",
+            "id": "cebbebce1c5f689b",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -179,28 +147,83 @@
               "icon": "lucide-bookmark",
               "title": "书签"
             }
+          },
+          {
+            "id": "9b5b0e980e175d91",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 240.83334350585938
+    "width": 300
   },
   "right": {
-    "id": "b5d9456f2ef0ff8d",
+    "id": "f4fead8a85f89f96",
     "type": "split",
     "children": [
       {
-        "id": "40112c05d15041e9",
+        "id": "bd0b51942932fd51",
         "type": "tabs",
         "children": [
           {
-            "id": "0575cc9883958615",
+            "id": "519f90f70a6eae75",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1795515870401-r5welxq",
+                      "conversationId": "conv-1796049978533-zcq9rzi4q"
+                    },
+                    {
+                      "tabId": "tab-1795705335869-g5vqt9a",
+                      "conversationId": "conv-1797001378398-r4s5jdpqr"
+                    },
+                    {
+                      "tabId": "tab-1795756889983-hw8kvnd",
+                      "conversationId": "conv-1796450939785-gxst3bh0r"
+                    },
+                    {
+                      "tabId": "tab-1795757023320-6e2xvaq",
+                      "conversationId": "conv-1796724583961-moi5hgzop"
+                    },
+                    {
+                      "tabId": "tab-1796729822089-8imk0md",
+                      "conversationId": "conv-1797222276438-lt6etnbpf"
+                    },
+                    {
+                      "tabId": "tab-1797233044114-3je7qxs",
+                      "conversationId": "conv-1797233068353-1vp2r4y2d"
+                    }
+                  ],
+                  "activeTabId": "tab-1797233044114-3je7qxs"
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          },
+          {
+            "id": "4349d9af592dc537",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "积昌/Skills/excalidraw-diagram-skill/references/color-palette.md",
+                "file": "总结好的大纲以及笔记/学校/科研/学术裁缝/自己的论文/第二篇论文/初稿/JPE_LaTeX投稿版/manuscript.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -210,25 +233,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "color-palette 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
-            "id": "720be0874f423ec2",
+            "id": "71f8af5c3ac610ba",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "积昌/Skills/excalidraw-diagram-skill/references/color-palette.md",
+                "file": "自动维护知识库/wiki/AI与技术工具/磁盘分区调整-D盘划100G给C盘.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "color-palette 的出链列表"
+              "title": "出链"
             }
           },
           {
-            "id": "73bb808c02d5983f",
+            "id": "6a5b08a158566b2e",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -243,7 +266,7 @@
             }
           },
           {
-            "id": "e1072e2c14efd794",
+            "id": "1fdc769d4721d3c3",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -255,48 +278,12 @@
               "icon": "lucide-archive",
               "title": "添加笔记属性"
             }
-          },
-          {
-            "id": "da571eaa16c85f06",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "积昌/Skills/excalidraw-diagram-skill/references/color-palette.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "color-palette 的大纲"
-            }
-          },
-          {
-            "id": "f7e2d8a1ef4b5f62",
-            "type": "leaf",
-            "state": {
-              "type": "claudian-view",
-              "state": {},
-              "icon": "bot",
-              "title": "Claudian"
-            }
-          },
-          {
-            "id": "2deaa3dcee976969",
-            "type": "leaf",
-            "state": {
-              "type": "file-properties",
-              "state": {},
-              "icon": "lucide-info",
-              "title": "笔记属性"
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 590.5
+    "width": 545.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -309,62 +296,56 @@
       "bases:新建数据库": false,
       "realclaudian:Open Claudian": false,
       "obsidian-excalidraw-plugin:新建绘图文件": false,
-      "hearth:打开 Hearth 主页": false,
       "drawio:Launch draw.io editor": false
     }
   },
-  "active": "f7e2d8a1ef4b5f62",
+  "active": "519f90f70a6eae75",
   "lastOpenFiles": [
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/论文初稿（Materials and Methods + Results and Discussion）.docx",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/fefdf62d9ff7b213e869c0ca4f1f02a8.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/c75983c30bd2a3098838d26da203e2cd.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/4dae51f665adb1d9a706ab6e04a9d665.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/da396ead14dfa36a802926b6a24d9339.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/cce0817d9fbc1def696fba96c70bb875.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/3595a24d29be5c4b8aed7cdb98fde6a8.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/433c9a45d7d8ef400ad6cf15c3214e1d.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/19d896cec05e03da5d0b2159cb749659.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg/7fffc19dc883ab1cc3d841e2f1ad7ec4.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqimg",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/gen_docx.py.tmp.7180.138b9ff04cdb",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/实验章初稿（Results and Discussion）.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/实验章初稿（Results and Discussion）.md.tmp.7180.693f50d204cc",
-    "_gh_backup.log",
-    "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/报名的成员的简历库/檀枭求职简历.pdf",
-    "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/落选/黑龙江大学-机械设计制造及其自动化-许明堂-18277049106.pdf",
-    "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/落选/黑龙江大学机电工程学院-机械设计制造及其自动化-王胜帅.pdf",
-    "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/落选/黑龙江大学机电工程学院-机械设计制造及其自动化+俄语-刘轶男.pdf",
-    "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/落选/简历(3).pdf",
-    "总结好的大纲以及笔记/学校/校园大使/校招直通车沙龙会简历筛选/落选/简历(4).pdf",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/方法章初稿（Materials and Methods）.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/论文结构/论文结构与写作顺序（SCI三区）.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/初稿/_eqcheck.png",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第一篇论文/论文结构/论文结构与写作顺序（SCI二区）.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/最简路线规划.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/参考文章/b模块&c模块/模块b'&c'的确定.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/参考文章/b模块&c模块/b模块&c模块 待下载文献清单.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/概念/图书馆订阅与论文获取权限.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/概念/JCR与中科院分区.md",
-    "自动维护知识库/wiki/学校课程/机械工程材料-热处理与材料命名.md",
-    "自动维护知识库/wiki/学校课程/理论力学-约束与受力分析.md",
-    "自动维护知识库/wiki/学校课程/电工学-电路分析方法与仿真.md",
-    "临时_赛题选择理由.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/课堂视频——如何写论文/2.4定基准模型.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/参考文章/基准模型A/基准模型A的选择（第二篇论文版）.md",
-    "微信公众号文章/机器之心/2026-07-21 - 去年冠军拿下融资、论文和专利，今年轮到你放「码」过来.md",
-    "_out.excalidraw.md",
-    "Clippings/Bilibili/英语/2026-09-14-初升高必备！45篇短文搞定3500词 第3篇 举重奶奶的逆龄人生丨背单词，看这个就够了！.md",
-    "总结好的大纲以及笔记/学校/课程/英语/第3篇短文-举重奶奶的逆龄人生（旁批笔记）_备份20260929.excalidraw.md",
-    "总结好的大纲以及笔记/学校/课程/英语/第3篇短文-举重奶奶的逆龄人生（旁批笔记）_备份20260915.excalidraw.md",
-    "总结好的大纲以及笔记/学校/课程/英语/第3篇短文-举重奶奶的逆龄人生（旁批笔记）.excalidraw.md",
-    "总结好的大纲以及笔记/知识库FAQ/26-Playwright页面等待字体测量超时（esm.sh动态导入卡住）.md",
-    "总结好的大纲以及笔记/学校/校园大使/日常工作&积分统计/三一集团校园大使累计积分.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/第二篇论文/参考文章/基准模型A/基准模型A 待下载文献清单.md",
-    "总结好的大纲以及笔记/技能/自媒体/小红书——创作&运营/三一校招直通车现场回顾小红书笔记.md",
-    "总结好的大纲以及笔记/学校/科研/学术裁缝/充电视频——写论文从入门到精通/未命名.canvas",
-    "Clippings/Bilibili/未命名.canvas",
-    "总结好的大纲以及笔记/学校/课程/大二上/未命名.canvas",
-    "总结好的大纲以及笔记/学校/大创与国创/国创赛相关文件/未命名.canvas",
-    "总结好的大纲以及笔记/未命名.canvas"
+    "总结好的大纲以及笔记/知识库FAQ/00-报错统计台账.md.tmp.16856.762531cbd246",
+    "总结好的大纲以及笔记/知识库FAQ/00-报错统计台账.md.tmp.16856.5970fbb8282c",
+    "总结好的大纲以及笔记/知识库FAQ/37-WebSearch火山方舟403与WebFetch域名验证失败的联网调研替代方案.md.tmp.16856.dc6488e01640",
+    "总结好的大纲以及笔记/知识库FAQ/37-WebSearch火山方舟403与WebFetch域名验证失败的联网调研替代方案.md.tmp.16856.4ab8b6888892",
+    "总结好的大纲以及笔记/知识库FAQ/37-WebSearch火山方舟403与WebFetch域名验证失败的联网调研替代方案.md.tmp.16856.e0fbb5b6326b",
+    "资料库/中间文件/脚本/_shop_js_probe.py",
+    "资料库/中间文件/文本/_antigravity_reset_card_pages.txt",
+    "资料库/中间文件/脚本/_antigravity_reset_card_fetch.py",
+    "资料库/中间文件/文本/_antigravity_reset_card_out.txt",
+    "资料库/中间文件/脚本/_antigravity_reset_card_research.py",
+    "资料库/中间文件/图片/dsh-remote-login-qr-1255.png",
+    "资料库/中间文件/图片/dsh-remote-login-qr.png",
+    "资料库/中间文件/文本/dsh-remote-login.log",
+    "资料库/微信公众号文章/数字生命卡兹克/2026-12-10 - 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。.md",
+    "总结好的大纲以及笔记/知识库FAQ/43-微信文章同步后找不到（Obsync同步目录未随迁移更新）.md",
+    "总结好的大纲以及笔记/知识库FAQ/42-反重力加载模型失败（Go后端不走系统代理）.md",
+    "总结好的大纲以及笔记/浪尖训练营/实习训练营/实习训练营2.0/01.第一节：赋能启动课/01.第一节：赋能启动课（精简版）.md",
+    "资料库/中间文件/图片/guohua_p1_hi.png",
+    "资料库/中间文件/图片/guohua_p4.png",
+    "资料库/中间文件/图片/guohua_p3.png",
+    "资料库/中间文件/图片/guohua_p2.png",
+    "资料库/中间文件/图片/guohua_p1.png",
+    "资料库/中间文件/图片/dsh-wechat-qr-new.png",
+    "资料库/中间文件/图片/dsh-swap-imcard.png",
+    "资料库/中间文件/图片/dsh-swap-page0.png",
+    "资料库/中间文件/文本/looped_model_card.md",
+    "资料库/中间文件/文本/awesome_dsh_readme.md",
+    "总结好的大纲以及笔记/个人/技能/AI/DeepSeek/2026-12-02-加个132MB的小插件，能让DeepSeek更快更聪明，还更省Token？/2026-12-02-加个132MB的小插件，能让DeepSeek更快更聪明，还更省Token？.md",
+    "资料库/中间文件/网页/aiprice_md_gemini-ultra-20x.md",
+    "资料库/中间文件/网页/aiprice_md_gemini-ultra-5x.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/纪要整理与源文件批量整理.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/附件型纪要.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/视频纪要与附件下载.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/错误速查与案例库.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/已知问题-排版渲染1-16.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/已知问题-实战规则17-32.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/PDF生成步骤与功能三.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/保存与质量检查清单.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/PDF模板与格式规范.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/errors-and-fixes.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/SKILL.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/evals/test_input.md",
+    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/evals/test_heimao_input.md",
+    "资料库/中间文件/备份/实习训练营2.0_原始_20261208/11.第十一节：6月实习上岸全攻略/6月实习上岸全攻略.md",
+    "资料库/中间文件/备份/实习训练营2.0_原始_20261208/13.第十三节：实习训练营总结课以及未来职业方向规划/13.第十三节：实习训练营总结课以及未来职业方向规划.md",
+    "资料库/中间文件/备份/实习训练营2.0_原始_20261208/12.第十二节：如何榨干暑期实习价值/12.第十二节：如何榨干暑期实习价值.md"
   ]
 }
