@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="780" height="540" viewBox="0 0 780 540" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Claudian&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;d1&quot; name=&quot;图&quot;&gt;7VZNj9owEP01c08wOPExCaG9VKrEoWeTDMRaEyNjvvrraxOHkARYVdpqpbZCQvYbz9jzZvJsINn2/EXzXfVNlShhEpRnIHOYTOIgsP8OuDQAbYGNFmUD3QFL8RMbMGzRgyhx77EGMkpJI3Z9sFB1jYXpYVxrdeovWytZ9oAd3+AIWBZcjtEfojRVg0Zx0OFfUWwqv/Ns6g1b3q71wL7ipTrdQSQHkmmlTDPanjOUjro+LYsn1tu5NNbmlcORy4PPBfIppAtIQshnEC8gjSCnkCbA2jOaS5u3Voe6RLdZCCQ9VcLgcscLZz3ZQlusMlvpzWshZaak0ldfgnxN1iuL741Wb3hnCbn7OQ9VG1/skPr5o3XNuY6oDZ6fJh7e6LRdiGqLRl/sEu/AZo2Hb8DJzCd76soZRh6r7krZlpj7DtrcIncs24En+gXpFJjlPXekJ1NIIjdgDJL4LyadBJ/Pemw5zq6sE0iDf4H1WfjJrA+pxbpMnAjb2Uqq4q3P5YgzpBG6/LylFVyHdEUKblxhOdLud5nSKLkRx77fo7S963clbMQbwxM6YJgNmNurgy7Qe93L8SDQ6AMZBjJcb9CMAl2rcMvnf2FaPqfRBxVm9A392cLk16shTiG393EGLIE8hmQBbA55BMkcWKNl6fUGYcDsMmJjQD6BmDqrG4+umPGCZ2rYPAVYeGdqTpK2YWm3r0My92Jwj41FFzlOO9ODR8b1VPHUZWTZtKdyu9tB1iHDBrUiaF41Za1qHMixh7gUm9pOC9txaPHUSaqwL7rEG7aiLCUOlJmMlZmuIieMH6LMNOg1FWF0JMyUPhBm8vvCbKfdq7Lpyu5lTvJf&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs><marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker></defs>
+<rect x="0" y="0" width="780" height="540" fill="#ffffff"/>
+<text x="390" y="58" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">电路的作用（二）· 信号的传递与处理</text>
+<line x1="150" y1="76" x2="630" y2="76" stroke="#d0d5dd" stroke-width="2" stroke-linecap="round"/>
+<text x="390" y="104" font-size="18" fill="#e74c3c" text-anchor="middle" font-family="KaiTi, SimSun, serif">弱电：电压低、电流小 —— 扩音、收音机、手机</text>
+<rect x="95" y="250" width="170" height="80" rx="10" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="3"/>
+<text x="180.0" y="297.0" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">信号源</text>
+<rect x="305" y="250" width="170" height="80" rx="10" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="3"/>
+<text x="390.0" y="297.0" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">放大器</text>
+<rect x="515" y="250" width="170" height="80" rx="10" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="3"/>
+<text x="600.0" y="297.0" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">扬声器</text>
+<line x1="265" y1="290.0" x2="305" y2="290.0" stroke="#e67e22" stroke-width="3" marker-end="url(#arrO)"/>
+<line x1="475" y1="290.0" x2="515" y2="290.0" stroke="#e67e22" stroke-width="3" marker-end="url(#arrO)"/>
+<text x="390" y="400" font-size="17" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">例：话筒拾音 → 放大 → 扬声器发声</text>
+<text x="390" y="428" font-size="16" fill="#6b7280" text-anchor="middle" font-family="KaiTi, SimSun, serif">收音机：接收电磁波 → 放大处理 → 发声　｜　手机：声音信号 → 电信号 → 远距离传输</text>
+</svg>

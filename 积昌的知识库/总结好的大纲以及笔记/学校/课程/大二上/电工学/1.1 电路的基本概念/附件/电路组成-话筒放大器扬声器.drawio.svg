@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="780" height="540" viewBox="0 0 780 540" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Claudian&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;d1&quot; name=&quot;图&quot;&gt;5ZdNj5swEIZ/zdwBk2AfISHtpVKlPfTshUmw1sGR42yy/fW1wRA+9qOHtFm1Corw6xmDnxl7DJDV/vJF80P1TZUoIQrKC5A1RBENAvvvhJdWWHbCTouylQbCg/iJrRh26kmUePRaKxmlpBGHsViousbCjDSutTqPzbZKliPhwHc4Ex4KLufqD1GaqlUTGlz1ryh2lX/yIvYde97ZeuFY8VKdBxLJgay0Uqa9219WKB26MZbNG739e2mszXsOz1ye/Fwgp5BugK0hTyBdA7PKBrIVUAr5EmgGWQ45A2ZFAvkCGIOUdjbMz8O8dGy0OtUluhcKgGTnShh8OPDC9Z5tMlitMntpW6G93QopV0oq3fgS5FuyfbT60Wj1hIOekLuf81C18QkRLn37Nbv2vZ5RG7y8CSfskdtMRbVHo1+syaXLytbDJ2m08O3zNeQh81o1CHcS+0zzWbbrR75Gwt74YLwTmCWwuKG/gDSGNLnS/3ehk+g3qC/+LHWb1emqoU4gC2Y5TxvFmjUBoRu3av6D5dDvYndbD3YxWNihp54lLlZZCt0zB9TtLM0Y7RhhrWqc8PYSl2JX22ZhqaDVM8dM2K0/9R17UZYSJ+jjOfqI0eCR3QZ9GE7Qh/EM/WvkSXA78rRJc1sHEshiVyto7uqGrR40BRp9xhDgMkGH9Sb70uLOIaAOO2uAZ2t3fUbgSVyQ4kbbDbsv8ClerMvUHR1t61Gq4uk91MOdt+3pjokuG8cloX0QlrMT54egNEpuxPPY77Vpe9fvStgRe8DRNKNtPRsNcVQnXaD3Gh4iJwPNSvZ0IMP1Ds1soCYK/Xz+VmD6TeHTBiZObhSYWcW+WWBs8/qR0ppfP/RI/gs=&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs><marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker></defs>
+<rect x="0" y="0" width="780" height="540" fill="#ffffff"/>
+<text x="390" y="58" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">电路的组成 · 话筒—放大器—扬声器</text>
+<line x1="150" y1="76" x2="630" y2="76" stroke="#d0d5dd" stroke-width="2" stroke-linecap="round"/>
+<text x="390" y="104" font-size="18" fill="#2980b9" text-anchor="middle" font-family="KaiTi, SimSun, serif">声 → 电信号：拾取、放大、重放（弱电系统）</text>
+<rect x="60" y="250" width="250" height="74" rx="10" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="3"/>
+<text x="185.0" y="295.0" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">话筒（拾音器）</text>
+<rect x="320" y="250" width="150" height="74" rx="10" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="3"/>
+<text x="395.0" y="295.0" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">放大器</text>
+<rect x="540" y="250" width="190" height="74" rx="10" fill="#eaf3fb" stroke="#1a1a1a" stroke-width="3"/>
+<text x="635.0" y="295.0" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">扬声器（喇叭）</text>
+<line x1="250" y1="287.0" x2="320" y2="287.0" stroke="#e67e22" stroke-width="3" marker-end="url(#arrO)"/>
+<line x1="470" y1="287.0" x2="540" y2="287.0" stroke="#e67e22" stroke-width="3" marker-end="url(#arrO)"/>
+<text x="155" y="224" font-size="20" font-weight="bold" fill="#2980b9" text-anchor="middle" font-family="KaiTi, SimSun, serif">信号源</text>
+<text x="395" y="224" font-size="20" font-weight="bold" fill="#e67e22" text-anchor="middle" font-family="KaiTi, SimSun, serif">中间环节</text>
+<text x="635" y="224" font-size="20" font-weight="bold" fill="#e74c3c" text-anchor="middle" font-family="KaiTi, SimSun, serif">负载</text>
+<text x="390" y="430" font-size="17" fill="#6b7280" text-anchor="middle" font-family="KaiTi, SimSun, serif">信号源 ＋ 中间环节 ＋ 负载 —— 与「电池—开关—灯泡」一一对应</text>
+</svg>

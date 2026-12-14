@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="780" height="540" viewBox="0 0 780 540" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Claudian&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;d1&quot; name=&quot;图&quot;&gt;7ZhNr6IwFIZ/TfeU8rkEL85sJpnExax76VGaqdTU+jW/fooUEdDxxoHEhdGY9u2H9H1OT6uIzNbHb4puih+SgUCuw46IfCDXjRzHfFbCqRaCRlgpzmrpSljwP1CLuFF3nMHWarWkpRSab7piLssSct3RqFLy0O22lIJ1hA1dwUBY5FQM1V+c6aJWw8hp9e/AV4X9Zt+zDWva9LXCtqBMHq4kkiEyU1LqurQ+zkBU1nVtmd9pvTyXglL/a8Ceip1di30QfWoWp+SuZFDN6CCSHgquYbGhedV6MDSNVui1MDVsiksuxEwKqUy9lKXplG61kr+hEZFLMK1eVWdZagsTB7Z+q1/9SHtQGo53F4YvdpkoA7kGrU6mix3gNhFlIwyHfl0/tLxIbPsUV6xc34rUxsjqMnfroylYK+/bmoUo9lDqoyxAKUaJM57RxiugS7L8/LLb3rRu47Drthu6A7eDG2aTYCSvfZTOkNl+phCZMhnV6yVbuhC8itfE87uR7Q+9xnhKs0MUmXienwOboASPbDbkQF/FbD/oBXbwtcAOg6mSSDY/h3rUbUpQfGmKBzzM+nXX9K65NnHfyOVU8FVpqrnxC4yeVm5ycxAmtmHNGRPwGIobR85nPA6UPpPm2L1iciuzE2eqZNMyMUAilHygLEZxiFLvvFmy82aJUJSgyH1pShCEUDk/BiWvdyZgb4gJkyk5DfJUyymq2MRnKulH9X5pKqGXk3ykvUMeb55JqfT9hZIl1Y289e2u1de5vW5pLt9VyHYPnfp7gA3u8Q+NUiCo5vvuuFurtkN/Sm5mfHzxbKbYyp3KwY66vpr3Jhqc8/2JNFUr0IOJzhAu63lzadKR74/DxY+dN5fp9gtxnuTSn8hz31xG5DKw89n98ubyX1wepp9nuVx+2ry5jMGFkOjV9ouptv8s1t3bf2dJ9hc=&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs><marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker></defs>
+<rect x="0" y="0" width="780" height="540" fill="#ffffff"/>
+<text x="390" y="58" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">电路的组成 · 电池—开关—灯泡</text>
+<line x1="150" y1="76" x2="630" y2="76" stroke="#d0d5dd" stroke-width="2" stroke-linecap="round"/>
+<text x="390" y="104" font-size="18" fill="#2980b9" text-anchor="middle" font-family="KaiTi, SimSun, serif">电源（信号源） ＋ 中间环节 ＋ 负载</text>
+<line x1="200" y1="175" x2="345" y2="175" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="455" y1="175" x2="590" y2="175" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="175" x2="200" y2="275" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="305" x2="200" y2="425" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="590" y1="175" x2="590" y2="258" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="590" y1="342" x2="590" y2="425" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="425" x2="590" y2="425" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="168" y1="275" x2="232" y2="275" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="184" y1="305" x2="216" y2="305" stroke="#1a1a1a" stroke-width="7" stroke-linecap="round"/>
+<text x="258" y="281" font-size="20" fill="#e74c3c" text-anchor="start" font-family="Times New Roman, SimSun, serif">+</text>
+<text x="258" y="311" font-size="22" fill="#e74c3c" text-anchor="start" font-family="Times New Roman, SimSun, serif">−</text>
+<circle cx="345" cy="175" r="5" fill="#1a1a1a"/>
+<circle cx="455" cy="175" r="5" fill="#1a1a1a"/>
+<line x1="345" y1="175" x2="438" y2="140" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="590" cy="300" r="42" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="560.301515190165" y1="270.301515190165" x2="619.698484809835" y2="329.698484809835" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="560.301515190165" y1="329.698484809835" x2="619.698484809835" y2="270.301515190165" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<text x="150" y="293" font-size="20" font-weight="bold" fill="#2980b9" text-anchor="end" font-family="KaiTi, SimSun, serif">电池</text>
+<text x="150" y="317" font-size="18" fill="#2980b9" text-anchor="end" font-family="KaiTi, SimSun, serif">（电源）</text>
+<text x="470" y="150" font-size="20" font-weight="bold" fill="#e67e22" text-anchor="start" font-family="KaiTi, SimSun, serif">开关</text>
+<text x="470" y="174" font-size="18" fill="#e67e22" text-anchor="start" font-family="KaiTi, SimSun, serif">（中间环节）</text>
+<text x="640" y="293" font-size="20" font-weight="bold" fill="#e74c3c" text-anchor="start" font-family="KaiTi, SimSun, serif">灯泡</text>
+<text x="640" y="317" font-size="18" fill="#e74c3c" text-anchor="start" font-family="KaiTi, SimSun, serif">（负载）</text>
+</svg>
