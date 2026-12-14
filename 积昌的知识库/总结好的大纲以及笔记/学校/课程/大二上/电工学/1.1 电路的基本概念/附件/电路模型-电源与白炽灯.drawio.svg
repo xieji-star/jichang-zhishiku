@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="780" height="540" viewBox="0 0 780 540" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Claudian&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;d1&quot; name=&quot;图&quot;&gt;7VndcuIgGH0a7gkkES7Fxt2bndlpL/aaJmgyG4ODWO0+/YIh/9q6NradruOMAwc+Es4BPo4CPFvtvym+Tn/IROQAwWQP8B1AiEBovi3wXAJhBSxVlpRQC3jI/ogS9Cp0myVi47AS0lLmOlt3wVgWhYh1B+NKyV2320LmSQdY86UYAA8xz4foryzRaYlOCGzw7yJbpu7Jge8aVrzq64BNyhO5a0E4AnimpNRlabWfidxS16VlfqK1fi8lCv1SwBPPt24u7kX0czU5JbdFIuyIHsBsl2ZaPKx5bFt3Rk2DpXqVu+ZFluczmUt1iMWLx0W8MKFso5X8LVotlHPIQxshC+0U9ap6q5/H7cfg5Xs9CaXF/uTsvJozs9SEXAmtnk0XF1DR7laZF7j6rtEMY4elLb0QdSB362RZD91waQqOztPURghQD0zNaBBEE0B9wAIQhYBNgXlENAdsBggBUQAYBQx1+xwCXR96aJoC4tumKQFTz0bRCBA2ENAQprsqddUoZCF60jmI59myMNXYECwMziz9mVn3U9ewypIkFz0V/euqGPZUnKCBirVgbRXxOCKqFzYI/LcN4lg+b2/g67Lq9WhFOBzQeoxVREZhNRr32ElELPgxamvK3pNa6HeoxXB47gRoSK3vj3Pq9JkVRTK1Sa9ZgSePhjYTZUuV38x8WXfhl88RySBVvsqTEjnX2VM37tisXehPmZkRa35x71xHQW+nb+RWxcJFtbNfb6A68NRAmqul0IOBDiLU87npci6d5+oyOJtuurxFFw+PpUtvoPpgu+kyhi64nwAu1oXedBlTF3rhfuknqivrYi0CBCS0FoFgwHDLTwSAHLzCwHxELYtRFtjBrQR2IGIiKaAEMFYHqCbgo43HkXucCCfCCnsF4+EH72s8vrIx9z6JM/cqZ27s950tEFQVTOv8P3bdPv5Y233/NW23T+Gr3rC+/nbMIbyZw3OSt98zIRhdmLwHSqHbpeoNuoRj6TKB76pLc4WqL0KmSuwtyhUMggGBNmO0f781SYPOW51NAplVCQfZyxVFVfI5dWmrnojg/We8ayFK4CO9Trq55mXLVJt/WMpl0fxLhaO/&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs><marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker></defs>
+<rect x="0" y="0" width="780" height="540" fill="#ffffff"/>
+<text x="390" y="58" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">电路模型 · 两个标准例子</text>
+<line x1="150" y1="76" x2="630" y2="76" stroke="#d0d5dd" stroke-width="2" stroke-linecap="round"/>
+<text x="390" y="104" font-size="18" fill="#2980b9" text-anchor="middle" font-family="KaiTi, SimSun, serif">用理想元件的组合，代替实际的电路元件</text>
+<rect x="40" y="150" width="330" height="290" rx="12" fill="#fbfcfd" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="205" y="184" font-size="17" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">① 电源（干电池）的模型</text>
+<circle cx="340" cy="250" r="5" fill="#1a1a1a"/>
+<circle cx="340" cy="390" r="5" fill="#1a1a1a"/>
+<text x="352" y="246" font-size="16" fill="#1a1a1a" text-anchor="start" font-family="Times New Roman, SimSun, serif">a</text>
+<text x="352" y="396" font-size="16" fill="#1a1a1a" text-anchor="start" font-family="Times New Roman, SimSun, serif">b</text>
+<line x1="340" y1="250" x2="250" y2="250" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="250" x2="130" y2="250" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<path d="M 250.0,250.0 L 244.2,237.0 L 232.5,263.0 L 220.8,237.0 L 209.2,263.0 L 197.5,237.0 L 185.8,263.0 L 180.0,250.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<line x1="130" y1="250" x2="130" y2="294" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="130" y1="346" x2="130" y2="390" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="130" cy="320" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<text x="130" y="315" font-size="18" fill="#e74c3c" text-anchor="middle" font-family="Times New Roman, SimSun, serif">+</text>
+<text x="130" y="340" font-size="20" fill="#e74c3c" text-anchor="middle" font-family="Times New Roman, SimSun, serif">−</text>
+<line x1="130" y1="390" x2="340" y2="390" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<text x="215" y="232" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="Times New Roman, SimSun, serif">r</text>
+<text x="88" y="326" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="Times New Roman, SimSun, serif">E</text>
+<text x="205" y="468" font-size="16" fill="#e67e22" text-anchor="middle" font-family="KaiTi, SimSun, serif">理想电压源（E）＋ 内阻（r）</text>
+<rect x="410" y="150" width="330" height="290" rx="12" fill="#fbfcfd" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="575" y="184" font-size="17" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">② 白炽灯的模型</text>
+<circle cx="450" cy="320" r="5" fill="#1a1a1a"/>
+<circle cx="700" cy="320" r="5" fill="#1a1a1a"/>
+<text x="450" y="300" font-size="16" fill="#1a1a1a" text-anchor="middle" font-family="Times New Roman, SimSun, serif">a</text>
+<text x="700" y="300" font-size="16" fill="#1a1a1a" text-anchor="middle" font-family="Times New Roman, SimSun, serif">b</text>
+<line x1="450" y1="320" x2="490" y2="320" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<line x1="650" y1="320" x2="700" y2="320" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+<path d="M 490.0,320.0 L 503.3,307.0 L 530.0,333.0 L 556.7,307.0 L 583.3,333.0 L 610.0,307.0 L 636.7,333.0 L 650.0,320.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<text x="570" y="292" font-size="20" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="Times New Roman, SimSun, serif">R</text>
+<text x="575" y="468" font-size="16" fill="#2980b9" text-anchor="middle" font-family="KaiTi, SimSun, serif">电阻为主、电感为次 → 理想电阻 R</text>
+</svg>

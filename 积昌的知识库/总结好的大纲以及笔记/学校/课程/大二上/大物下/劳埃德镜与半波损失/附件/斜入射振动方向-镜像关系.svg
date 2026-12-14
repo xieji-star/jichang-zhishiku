@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2c3e50"/></marker><marker id="arrR" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#e74c3c"/></marker><marker id="arrB" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#2980b9"/></marker></defs>
+<rect width="720" height="620" fill="#ffffff"/>
+<rect x="90" y="410" width="540" height="74" fill="#dfe6ee"/>
+<line x1="90" y1="410" x2="630" y2="410" stroke="#1f3a5f" stroke-width="3"/>
+<text x="612" y="450" text-anchor="end" font-size="15" fill="#5b6b7c">玻璃（光密介质）</text>
+<line x1="360" y1="150" x2="360" y2="500" stroke="#95a5a6" stroke-width="1.6" stroke-dasharray="7 6"/>
+<text x="368" y="164" font-size="15" fill="#7f8c8d">法线</text>
+<line x1="167.2" y1="180.2" x2="360.0" y2="410.0" stroke="#2c3e50" stroke-width="2.4" marker-end="url(#arr)"/>
+<line x1="360.0" y1="410.0" x2="552.8" y2="180.2" stroke="#2c3e50" stroke-width="2.4" marker-end="url(#arr)"/>
+<path d="M 360.0,332.0 L 358.3,332.0 L 356.6,332.1 L 354.9,332.2 L 353.2,332.3 L 351.5,332.5 L 349.8,332.7 L 348.1,332.9 L 346.5,333.2 L 344.8,333.5 L 343.1,333.8 L 341.5,334.2 L 339.8,334.7 L 338.2,335.1 L 336.5,335.6 L 334.9,336.1 L 333.3,336.7 L 331.7,337.3 L 330.2,337.9 L 328.6,338.6 L 327.0,339.3 L 325.5,340.0 L 324.0,340.8 L 322.5,341.6 L 321.0,342.5 L 319.5,343.3 L 318.1,344.2 L 316.7,345.1 L 315.3,346.1 L 313.9,347.1 L 312.5,348.1 L 311.2,349.2 L 309.9,350.2" fill="none" stroke="#e67e22" stroke-width="1.8"/>
+<path d="M 360.0,332.0 L 361.7,332.0 L 363.4,332.1 L 365.1,332.2 L 366.8,332.3 L 368.5,332.5 L 370.2,332.7 L 371.9,332.9 L 373.5,333.2 L 375.2,333.5 L 376.9,333.8 L 378.5,334.2 L 380.2,334.7 L 381.8,335.1 L 383.5,335.6 L 385.1,336.1 L 386.7,336.7 L 388.3,337.3 L 389.8,337.9 L 391.4,338.6 L 393.0,339.3 L 394.5,340.0 L 396.0,340.8 L 397.5,341.6 L 399.0,342.5 L 400.5,343.3 L 401.9,344.2 L 403.3,345.1 L 404.7,346.1 L 406.1,347.1 L 407.5,348.1 L 408.8,349.2 L 410.1,350.2" fill="none" stroke="#e67e22" stroke-width="1.8"/>
+<text x="325.8" y="316.0" font-size="17" font-style="italic" fill="#e67e22" text-anchor="middle">i</text>
+<text x="394.2" y="316.0" font-size="17" font-style="italic" fill="#e67e22" text-anchor="middle">i&#39;</text>
+<line x1="215.5" y1="309.3" x2="286.0" y2="250.2" stroke="#e74c3c" stroke-width="3.2" marker-end="url(#arrR)"/>
+<line x1="286.0" y1="250.2" x2="215.5" y2="309.3" stroke="#e74c3c" stroke-width="3.2" marker-end="url(#arrR)"/>
+<line x1="434.0" y1="250.2" x2="504.5" y2="309.3" stroke="#2980b9" stroke-width="3.2" marker-end="url(#arrB)"/>
+<line x1="504.5" y1="309.3" x2="434.0" y2="250.2" stroke="#2980b9" stroke-width="3.2" marker-end="url(#arrB)"/>
+<circle cx="199.3" cy="218.5" r="13" fill="#ffffff" stroke="#2c3e50" stroke-width="1.8"/>
+<line x1="192.8" y1="212.0" x2="205.8" y2="225.0" stroke="#2c3e50" stroke-width="1.8"/>
+<line x1="192.8" y1="225.0" x2="205.8" y2="212.0" stroke="#2c3e50" stroke-width="1.8"/>
+<circle cx="520.7" cy="218.5" r="13" fill="#ffffff" stroke="#2c3e50" stroke-width="1.8"/>
+<circle cx="520.7" cy="218.5" r="3.6" fill="#2c3e50"/>
+<text x="161.2" y="184.2" font-size="16" fill="#2c3e50" text-anchor="end">入射光</text>
+<text x="558.8" y="184.2" font-size="16" fill="#2c3e50">反射光</text>
+<text x="198.7" y="325.8" font-size="15" fill="#e74c3c" text-anchor="end">入射光振动方向（面内）</text>
+<text x="521.3" y="325.8" font-size="15" fill="#2980b9">反射光振动方向（面内）</text>
+<circle cx="126" cy="243" r="9" fill="#fff" stroke="#2c3e50" stroke-width="1.6"/>
+<line x1="121" y1="238" x2="131" y2="248" stroke="#2c3e50" stroke-width="1.6"/><line x1="121" y1="248" x2="131" y2="238" stroke="#2c3e50" stroke-width="1.6"/>
+<text x="144" y="248" font-size="14" fill="#7f8c8d">垂直于纸面向里</text>
+<circle cx="126" cy="277" r="9" fill="#fff" stroke="#2c3e50" stroke-width="1.6"/><circle cx="126" cy="277" r="2.6" fill="#2c3e50"/>
+<text x="144" y="282" font-size="14" fill="#7f8c8d">垂直于纸面向外</text>
+<text x="360" y="560" text-anchor="middle" font-size="16" fill="#c0392b">反射光与入射光的振动方向关于界面互为“镜像”，夹角 2i：既不平行，也不反平行</text>
+<text x="360" y="590" text-anchor="middle" font-size="16" fill="#c0392b">→ 即使发生半波损失（相位差 π），两者在反射点也不能相消</text>
+</svg>

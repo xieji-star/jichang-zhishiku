@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="780" height="540" viewBox="0 0 780 540" content="&lt;mxfile host=&quot;app.diagrams.net&quot; agent=&quot;Claudian&quot; type=&quot;device&quot;&gt;&lt;diagram id=&quot;d1&quot; name=&quot;图&quot;&gt;7VdNj5swEP01c60gDmCOkJL2UqlSDj17wQnWOjhynK/++o7B4SNssto2VaRoFSka3nhseG/wM0Bm6+M3zTblD1VwCROvOAL5CpMJ9Tz8t8CpAcIzsNKiaKAesBC/eQP6Z3QnCr51WAMZpaQRmyGYq6riuRlgTGt1GA5bKlkMgA1b8RGwyJkco79EYcoGjajX4d+5WJVu5WDqEmt2HuuAbckKdehBJAMy00qZJlofZ1xa6oa0zK9k2/vSvDK3CvZM7tyzQBZAkkGcQRZDHAMNIIsgnkKKAYU0gmTubtaczgRotasKblf1gaSHUhi+2LDcZg+oOGKlWUuXXgopZ0oqXdeSJVkGywjxrdHqlfcyPrM/W6Eq41T3p+76rXHNfe25Nvx4lQG/5RXbkas1N/qEQ1wBCZsK14mTwClz6HT1CW2wsqdp5MYx10qrduaObgwc4zfYR649oCFkIVACKbF6oAYYZ6hBCmn4xOzjq/94+oetjjokFBLf6oAvBU2fmP6p/2j6kWlkvWn60HX/5W6EQWRBDJIJxPSJBQm9BwtySS2visQaJl69SJW/Drm8zlmTOZsjPnHaieS1XPFi5LPvMqW5ZEbsh3VvPbYr/akEztgy7EfTIcM0+HLB3VbtdM5dXd88L6YabV7jqQzTK25GU9VKtM/0KU5nxncTZ7S1fYrzj+IEwd3EGW1z/1sctPnEs05vg9ieqcY2n80hnQGd2RSajD0K4MkAjwVJHST1Ia0Nesb17unZIlhVr05x9bg+7Hl2hm7R+rBHM1uFKYv8lTdmpC4f9yOakrnVg5Wq+IU9OohJsarwMscG44in1uIEfg0lLrEWRSH5hVOSsVOGLxF++93LKQcdNJ2MjTI8j+kbJfm4UeJl90XWNGD3VUuyPw==&lt;/diagram&gt;&lt;/mxfile&gt;">
+<defs><marker id="arrK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e67e22"/></marker></defs>
+<rect x="0" y="0" width="780" height="540" fill="#ffffff"/>
+<text x="390" y="58" font-size="26" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">模型化 · 从实际电路到解决实际问题</text>
+<line x1="150" y1="76" x2="630" y2="76" stroke="#d0d5dd" stroke-width="2" stroke-linecap="round"/>
+<text x="390" y="104" font-size="18" fill="#2980b9" text-anchor="middle" font-family="KaiTi, SimSun, serif">用理想元件的组合，模拟实际电路</text>
+<rect x="36" y="250" width="138" height="70" rx="10" fill="#f3f5f7" stroke="#1a1a1a" stroke-width="3"/>
+<text x="105.0" y="292.0" font-size="18" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">实际电路</text>
+<rect x="226" y="250" width="138" height="70" rx="10" fill="#f3f5f7" stroke="#1a1a1a" stroke-width="3"/>
+<text x="295.0" y="292.0" font-size="18" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">理想元件</text>
+<rect x="416" y="250" width="138" height="70" rx="10" fill="#f3f5f7" stroke="#1a1a1a" stroke-width="3"/>
+<text x="485.0" y="292.0" font-size="18" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">电路模型</text>
+<rect x="606" y="250" width="138" height="70" rx="10" fill="#f3f5f7" stroke="#1a1a1a" stroke-width="3"/>
+<text x="675.0" y="292.0" font-size="18" font-weight="bold" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">解决实际问题</text>
+<line x1="174" y1="285.0" x2="226" y2="285.0" stroke="#1a1a1a" stroke-width="3" marker-end="url(#arrK)"/>
+<line x1="364" y1="285.0" x2="416" y2="285.0" stroke="#1a1a1a" stroke-width="3" marker-end="url(#arrK)"/>
+<line x1="554" y1="285.0" x2="606" y2="285.0" stroke="#1a1a1a" stroke-width="3" marker-end="url(#arrK)"/>
+<text x="200.0" y="350" font-size="16" fill="#6b7280" text-anchor="middle" font-family="KaiTi, SimSun, serif">抽象</text>
+<text x="390.0" y="350" font-size="16" fill="#6b7280" text-anchor="middle" font-family="KaiTi, SimSun, serif">组合</text>
+<text x="580.0" y="350" font-size="16" fill="#6b7280" text-anchor="middle" font-family="KaiTi, SimSun, serif">研究</text>
+<text x="390" y="430" font-size="17" fill="#1a1a1a" text-anchor="middle" font-family="KaiTi, SimSun, serif">研究模型，是为了了解实际电路的特性，从而解决实际问题。</text>
+</svg>

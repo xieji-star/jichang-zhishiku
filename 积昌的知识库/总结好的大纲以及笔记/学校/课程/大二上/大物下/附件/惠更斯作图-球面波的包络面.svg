@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="580" viewBox="0 0 660 580" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <defs>
+    <marker id="arr2" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#e74c3c"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="660" height="580" fill="#ffffff"/>
+
+  <!-- 子波（次波）：旧波前上各点发出的同半径子波 -->
+  <g fill="rgba(93,173,226,0.10)" stroke="#5dade2" stroke-width="1.6">
+    <circle cx="415" cy="260" r="55"/>
+    <circle cx="367.5" cy="342.3" r="55"/>
+    <circle cx="272.5" cy="342.3" r="55"/>
+    <circle cx="225" cy="260" r="55"/>
+    <circle cx="272.5" cy="177.7" r="55"/>
+    <circle cx="367.5" cy="177.7" r="55"/>
+  </g>
+
+  <!-- 旧波前（以 S 为中心的球面/圆） -->
+  <circle cx="320" cy="260" r="95" fill="none" stroke="#1f3a5f" stroke-width="3.2"/>
+  <!-- 包络面 = 新波前（所有子波的公切圆） -->
+  <circle cx="320" cy="260" r="150" fill="none" stroke="#e74c3c" stroke-width="4"/>
+
+  <!-- 波向外扩散箭头 -->
+  <g stroke="#e74c3c" stroke-width="1.8" fill="none">
+    <line x1="454.2" y1="337.5" x2="484.5" y2="355" marker-end="url(#arr2)"/>
+    <line x1="320" y1="415" x2="320" y2="450" marker-end="url(#arr2)"/>
+    <line x1="185.8" y1="337.5" x2="155.5" y2="355" marker-end="url(#arr2)"/>
+    <line x1="185.8" y1="182.5" x2="155.5" y2="165" marker-end="url(#arr2)"/>
+    <line x1="320" y1="105" x2="320" y2="70" marker-end="url(#arr2)"/>
+    <line x1="454.2" y1="182.5" x2="484.5" y2="165" marker-end="url(#arr2)"/>
+  </g>
+
+  <!-- 子波源点 -->
+  <g fill="#1f3a5f">
+    <circle cx="415" cy="260" r="4"/>
+    <circle cx="367.5" cy="342.3" r="4"/>
+    <circle cx="272.5" cy="342.3" r="4"/>
+    <circle cx="225" cy="260" r="4"/>
+    <circle cx="272.5" cy="177.7" r="4"/>
+    <circle cx="367.5" cy="177.7" r="4"/>
+  </g>
+  <!-- 子波与包络面的切点 -->
+  <g fill="#e74c3c">
+    <circle cx="470" cy="260" r="3.4"/>
+    <circle cx="395" cy="389.9" r="3.4"/>
+    <circle cx="245" cy="389.9" r="3.4"/>
+    <circle cx="170" cy="260" r="3.4"/>
+    <circle cx="245" cy="130.1" r="3.4"/>
+    <circle cx="395" cy="130.1" r="3.4"/>
+  </g>
+
+  <!-- 中心波源 -->
+  <circle cx="320" cy="260" r="5" fill="#1f3a5f"/>
+
+  <!-- 引线 -->
+  <g stroke="#95a5a6" stroke-width="1" stroke-dasharray="4 3" fill="none">
+    <line x1="150" y1="128" x2="232" y2="206"/>
+    <line x1="466" y1="110" x2="400" y2="134"/>
+    <line x1="158" y1="462" x2="243" y2="392"/>
+  </g>
+
+  <!-- 标注 -->
+  <g font-size="15" fill="#2c3e50">
+    <text x="112" y="120" text-anchor="middle" fill="#1f3a5f">旧波前</text>
+    <text x="472" y="105" text-anchor="start">子波（次波）</text>
+    <text x="320" y="300" text-anchor="middle" font-size="14" fill="#1f3a5f">波源 S</text>
+    <text x="140" y="470" text-anchor="end" fill="#c0392b">包络面 = 新波前</text>
+    <text x="330" y="558" text-anchor="middle" font-size="13.5" fill="#7f8c8d">所有子波（浅蓝）的公切圆（红线）就是新波前</text>
+  </g>
+</svg>
