@@ -519,3 +519,4 @@ python main.py
 - [[Codex模型配置方法大全]]
 - [[SKILL的定义以及使用]]
 - [[Codex使用教程]] — Codex 安装与使用指南
+- [[2026-12-21-AI时代Git与GitHub完整教程]] — 自然语言驱动的 Git、GitHub、分支、worktree、Issue 与 PR 协作教程。

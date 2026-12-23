@@ -8,89 +8,73 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b7fb564b92d67505",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/JD原始截图/嘉立创——产品运营_完整JD.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "嘉立创——产品运营_完整JD"
-            }
-          },
-          {
-            "id": "246bd926f4566509",
+            "id": "5d3629e7d1944521",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/简历素材库/简历材料_字节跳动_新媒体运营.md",
+                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/面试/2026.12.17-猎豹移动AI短视频运营实习生-1分钟自我介绍稿/2026.12.17-猎豹移动AI短视频运营实习生-1分钟自我介绍稿.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "简历材料_字节跳动_新媒体运营"
+              "title": "2026.12.17-猎豹移动AI短视频运营实习生-1分钟自我介绍稿"
             }
           },
           {
-            "id": "ade650ea8a6cfdd4",
+            "id": "b2e5868e4653d4d6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-08-分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍/2026-12-08-分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍.md",
+                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/面试/2026.12.18-同花顺视频运营实习生-反问问题库.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-08-分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍"
+              "title": "2026.12.18-同花顺视频运营实习生-反问问题库"
             }
           },
           {
-            "id": "e179a3d9a40811e9",
+            "id": "4c47654cc0b114cb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "总结好的大纲以及笔记/浪尖训练营/实习训练营/实习训练营2.0/01.第一节：赋能启动课/01.第一节：赋能启动课（精简版）.md",
-                "mode": "preview",
-                "source": false
+                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/简历/通用简历/通用简历-新媒体运营-谢积昌.pdf"
               },
-              "icon": "lucide-file",
-              "title": "01.第一节：赋能启动课（精简版）"
+              "icon": "lucide-file-text",
+              "title": "通用简历-新媒体运营-谢积昌"
             }
           },
           {
-            "id": "f40131ba16f48935",
+            "id": "f8f74920720e8e37",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "资料库/微信公众号文章/数字生命卡兹克/2026-12-10 - 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。.md",
+                "file": "总结好的大纲以及笔记/个人/技能/AI/Google账号/2026-12-05-彻底告别谷歌风控！扫码、停用全搞定，买成品号赶紧收藏！/2026-12-05-彻底告别谷歌风控！扫码、停用全搞定，买成品号赶紧收藏！.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-10 - 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。"
+              "title": "2026-12-05-彻底告别谷歌风控！扫码、停用全搞定，买成品号赶紧收藏！"
             }
           },
           {
-            "id": "fd185a055977327b",
+            "id": "2ba951d1b00b0d8e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-04-AI 已经能「开盒」所有人/2026-12-04-AI 已经能「开盒」所有人.md",
-                "mode": "preview",
-                "source": false
+                "file": "总结好的大纲以及笔记/实习就业/自己的素材库/简历/通用简历/通用简历-新媒体运营-谢积昌.pdf"
               },
-              "icon": "lucide-file",
-              "title": "2026-12-04-AI 已经能「开盒」所有人"
+              "icon": "lucide-file-text",
+              "title": "通用简历-新媒体运营-谢积昌"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -191,11 +175,11 @@
                     },
                     {
                       "tabId": "tab-1795705335869-g5vqt9a",
-                      "conversationId": "conv-1797001378398-r4s5jdpqr"
+                      "conversationId": "conv-1797867267628-20uis6snv"
                     },
                     {
                       "tabId": "tab-1795756889983-hw8kvnd",
-                      "conversationId": "conv-1796450939785-gxst3bh0r"
+                      "conversationId": "conv-1797869833807-cbm9rllxl"
                     },
                     {
                       "tabId": "tab-1795757023320-6e2xvaq",
@@ -203,14 +187,10 @@
                     },
                     {
                       "tabId": "tab-1796729822089-8imk0md",
-                      "conversationId": "conv-1797222276438-lt6etnbpf"
-                    },
-                    {
-                      "tabId": "tab-1797233044114-3je7qxs",
-                      "conversationId": "conv-1797233068353-1vp2r4y2d"
+                      "conversationId": "conv-1797648201509-g5rrekoik"
                     }
                   ],
-                  "activeTabId": "tab-1797233044114-3je7qxs"
+                  "activeTabId": "tab-1796729822089-8imk0md"
                 }
               },
               "icon": "bot",
@@ -234,20 +214,6 @@
               },
               "icon": "links-coming-in",
               "title": "反向链接"
-            }
-          },
-          {
-            "id": "71f8af5c3ac610ba",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "自动维护知识库/wiki/AI与技术工具/磁盘分区调整-D盘划100G给C盘.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "出链"
             }
           },
           {
@@ -278,12 +244,26 @@
               "icon": "lucide-archive",
               "title": "添加笔记属性"
             }
+          },
+          {
+            "id": "71f8af5c3ac610ba",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "总结好的大纲以及笔记/个人/技能/AI/Google账号/2026-12-05-彻底告别谷歌风控！扫码、停用全搞定，买成品号赶紧收藏！/2026-12-05-彻底告别谷歌风控！扫码、停用全搞定，买成品号赶紧收藏！.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 545.833251953125
+    "width": 475.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -301,51 +281,51 @@
   },
   "active": "519f90f70a6eae75",
   "lastOpenFiles": [
-    "总结好的大纲以及笔记/知识库FAQ/00-报错统计台账.md.tmp.16856.367d8f1208d5",
-    "总结好的大纲以及笔记/知识库FAQ/44-知识库增量备份单次push被重置（积压过大与超100MB大文件）.md",
-    "资料库/中间文件/日志/_github_push_batches.log",
-    "资料库/中间文件/脚本/_github_push_batches.py",
-    "资料库/中间文件/脚本/_github_push_batches.py.tmp.16856.c6c41050c04a",
-    "总结好的大纲以及笔记/知识库FAQ/00-报错统计台账.md.tmp.16856.762531cbd246",
-    "总结好的大纲以及笔记/知识库FAQ/00-报错统计台账.md.tmp.16856.5970fbb8282c",
-    "总结好的大纲以及笔记/知识库FAQ/37-WebSearch火山方舟403与WebFetch域名验证失败的联网调研替代方案.md.tmp.16856.dc6488e01640",
-    "总结好的大纲以及笔记/知识库FAQ/37-WebSearch火山方舟403与WebFetch域名验证失败的联网调研替代方案.md.tmp.16856.4ab8b6888892",
-    "总结好的大纲以及笔记/知识库FAQ/37-WebSearch火山方舟403与WebFetch域名验证失败的联网调研替代方案.md.tmp.16856.e0fbb5b6326b",
-    "资料库/中间文件/脚本/_shop_js_probe.py",
-    "资料库/中间文件/文本/_antigravity_reset_card_pages.txt",
-    "资料库/中间文件/图片/dsh-remote-login-qr-1255.png",
-    "资料库/中间文件/图片/dsh-remote-login-qr.png",
-    "资料库/微信公众号文章/数字生命卡兹克/2026-12-10 - 分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。.md",
-    "总结好的大纲以及笔记/知识库FAQ/43-微信文章同步后找不到（Obsync同步目录未随迁移更新）.md",
-    "总结好的大纲以及笔记/知识库FAQ/42-反重力加载模型失败（Go后端不走系统代理）.md",
-    "总结好的大纲以及笔记/浪尖训练营/实习训练营/实习训练营2.0/01.第一节：赋能启动课/01.第一节：赋能启动课（精简版）.md",
-    "资料库/中间文件/图片/guohua_p1_hi.png",
-    "资料库/中间文件/图片/guohua_p4.png",
-    "资料库/中间文件/图片/guohua_p3.png",
-    "资料库/中间文件/图片/guohua_p2.png",
-    "资料库/中间文件/图片/guohua_p1.png",
-    "资料库/中间文件/图片/dsh-wechat-qr-new.png",
-    "资料库/中间文件/图片/dsh-swap-imcard.png",
-    "资料库/中间文件/图片/dsh-swap-page0.png",
-    "资料库/中间文件/文本/looped_model_card.md",
-    "资料库/中间文件/文本/awesome_dsh_readme.md",
-    "总结好的大纲以及笔记/个人/技能/AI/DeepSeek/2026-12-02-加个132MB的小插件，能让DeepSeek更快更聪明，还更省Token？/2026-12-02-加个132MB的小插件，能让DeepSeek更快更聪明，还更省Token？.md",
-    "资料库/中间文件/网页/aiprice_md_gemini-ultra-20x.md",
-    "资料库/中间文件/网页/aiprice_md_gemini-ultra-5x.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/纪要整理与源文件批量整理.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/附件型纪要.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/视频纪要与附件下载.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/错误速查与案例库.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/已知问题-排版渲染1-16.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/已知问题-实战规则17-32.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/PDF生成步骤与功能三.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/保存与质量检查清单.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/PDF模板与格式规范.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/references/errors-and-fixes.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/SKILL.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/evals/test_input.md",
-    "资料库/中间文件/备份/科研_文档转换+排版_覆盖前_20261209/evals/test_heimao_input.md",
-    "资料库/中间文件/备份/实习训练营2.0_原始_20261208/11.第十一节：6月实习上岸全攻略/6月实习上岸全攻略.md",
-    "资料库/中间文件/备份/实习训练营2.0_原始_20261208/13.第十三节：实习训练营总结课以及未来职业方向规划/13.第十三节：实习训练营总结课以及未来职业方向规划.md"
+    "自动维护知识库/wiki/学术裁缝/学术论文写作与可视化规范.md",
+    "自动维护知识库/wiki/AI与技术工具/AI辅助Blender三维创作工作流.md",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流.md",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_9.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_4.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_8.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_7.gif",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_6.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_5.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_3.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_21.png",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_22.jpg",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件/img_19.jpg",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流/附件",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-18-GPT-6.3 Astra复原圆明园完整工作流",
+    "总结好的大纲以及笔记/个人/技能/AI/GitHub/2026-12-21-AI时代Git与GitHub完整教程/2026-12-21-AI时代Git与GitHub完整教程.md",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-20-顶会论文写作与可视化指南/附件",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-20-顶会论文写作与可视化指南",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-23-用Prompt每天打破认知盲区/2026-12-23-用Prompt每天打破认知盲区.md",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-23-用Prompt每天打破认知盲区/附件",
+    "总结好的大纲以及笔记/个人/技能/AI/其他/2026-12-23-用Prompt每天打破认知盲区",
+    "总结好的大纲以及笔记/个人/技能/AI/GitHub/2026-12-21-AI时代Git与GitHub完整教程/附件",
+    "总结好的大纲以及笔记/个人/技能/AI/GitHub/2026-12-21-AI时代Git与GitHub完整教程",
+    "总结好的大纲以及笔记/个人/技能/AI/GitHub",
+    "总结好的大纲以及笔记/个人/技能/AI/Claude Code/2026-12-23-Claude Opus 5.6 官方使用指南/附件",
+    "资料库/微信公众号文章/数字生命卡兹克/2026-12-18 - 毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。.md",
+    "资料库/微信公众号文章/量子位/2026-12-20 - 论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得.md",
+    "资料库/微信公众号文章/秋芝2046/2026-12-21 - 人人必备！50分钟全面掌握 AI 时代 GitHub～【附完整文档】.md",
+    "资料库/微信公众号文章/Datawhale/2026-12-23 - 刚刚，Claude Opus 5.6 官方使用指南发布！.md",
+    "资料库/微信公众号文章/数字生命卡兹克/2026-12-23 - 分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。.md",
+    "总结好的大纲以及笔记/知识库FAQ/50-零字节Markdown导致正则扫描报错（Value cannot be null）.md",
+    "总结好的大纲以及笔记/知识库FAQ/原始文件备份/00-报错统计台账-20261223-before-error50.md",
+    "资料库/微信公众号文章/Aura拾色/2026-12-10 - 大自然配色师 鱼🐟.md",
+    "资料库/中间文件/文本/_apkeep_apkpure_usage.md",
+    "总结好的大纲以及笔记/实习就业/自己的素材库/面试/2026.12.18-同花顺视频运营实习生-反问问题库.md",
+    "总结好的大纲以及笔记/实习就业/自己的素材库/面试/2026.12.17-猎豹移动AI短视频运营实习生-1分钟自我介绍稿/2026.12.17-猎豹移动AI短视频运营实习生-1分钟自我介绍稿.md",
+    "总结好的大纲以及笔记/实习就业/自己的素材库/JD深度剖析/新媒体运营/同花顺视频运营实习生_深度分析报告.md",
+    "总结好的大纲以及笔记/实习就业/自己的素材库/面试/2026.07.19-新媒体岗位面试素材库-基于实习就业知识库优化.md",
+    "总结好的大纲以及笔记/知识库FAQ/00-报错统计台账.md",
+    "总结好的大纲以及笔记/知识库FAQ/07-报告frontmatter标签YAML注释符报错.md",
+    "总结好的大纲以及笔记/知识库FAQ/10-mihomo IPv6出站导致ChatGPT被CF风控.md",
+    "总结好的大纲以及笔记/知识库FAQ/13-Electron二进制下载fetch failed（Node fetch代理兼容性）.md",
+    "总结好的大纲以及笔记/知识库FAQ/11-mihomo sniffing关闭导致TUN直连OpenAI分流失效（Codex登录token交换失败）.md",
+    "总结好的大纲以及笔记/知识库FAQ/12-GitHub推送被Secret-Scanning拦截（快照含API密钥）.md",
+    "总结好的大纲以及笔记/知识库FAQ/16-小火箭代理节点失效导致境外无法访问（PR_END_OF_FILE_ERROR）.md",
+    "总结好的大纲以及笔记/知识库FAQ/19-obsidian-git插件报无有效git仓库.md"
   ]
 }

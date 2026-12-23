@@ -85,12 +85,16 @@ ROBO_EXTRA = {
         "45篇短文搞定3500词 第9-45篇 合集（附目录）.pdf",
         #   AI开发平台演示视频.zip（288.1MB，2026-12-14 首次全量补传时发现）
         "AI开发平台演示视频.zip",
+        # Sensitive deployment note: contains a real API key; never copy it to the public backup. / 敏感部署文档含真实 API key，禁止进入公开备份。
+        "本地部署短视频分析程序介绍文档.md",
     ],
 }
 CLEANUP = {
     ".claudian": ["sessions"],
     ".obsidian": ["plugins/drawio/webapp"],
     "总结好的大纲以及笔记": [
+        "实习就业/实习岗位/创业黑马——数智科技部门/全自动爬取短视频、推文爆款程序/本地部署短视频分析程序介绍文档.md",
+        # 兼容旧目录结构，防止历史残留再次进入备份。/ Keep the legacy path so stale mirrored copies are removed too.
         "实习就业/创业黑马——数智科技部门/全自动爬取短视频、推文爆款程序/本地部署短视频分析程序介绍文档.md",
         # 智能助手配置（2026-08-29 迁移入此目录）：排除密钥与运行态
         "技能/AI/智能助手的配置/飞书智能助手/飞书智能助手/config.json",

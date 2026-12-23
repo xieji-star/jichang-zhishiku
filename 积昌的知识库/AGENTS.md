@@ -101,6 +101,7 @@
 | `mock-interview` | 模拟面试 |
 | `kb-error-repair` | 知识库报错修复 |
 | `resume-material-recorder` | 简历素材记录 |
+| `file-transfer-organizer` | 文件传输助手信息整理 |
 
 > 维护约定：`.agents/skills/` 是 Codex 专用副本（英文名 + Codex 严格格式），`.claude/skills/` 是 Claude 原版（中文名）。两处内容应保持一致；新增/更新 skill 时同步两处。
 

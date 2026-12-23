@@ -3,7 +3,7 @@ title: "Codex 网络故障：青旅环境 Vortex 被切到 direct 模式（隧�
 type: "知识库 FAQ / 报错修复"
 date: 2026-08-06
 created: 2026-08-06
-updated: 2026-08-15
+updated: 2026-12-14
 environment: "🏨 青旅"
 tags:
   - Codex
@@ -12,6 +12,8 @@ tags:
   - Vortex
   - mihomo
   - direct模式
+  - global模式
+  - 反重力
   - TUN
   - 青旅
 source: "2026-08-06 晚间青旅现场实测 + Vortex 控制 API 诊断"
@@ -19,14 +21,14 @@ source: "2026-08-06 晚间青旅现场实测 + Vortex 控制 API 诊断"
 
 # 🏨 Codex 网络故障：青旅环境（Vortex direct 模式）
 
-> [!summary] 📊 报错统计速览（截至 2026-09-20）
-> 🔥 **本文档共记录 <span style="color:#e74c3c">12 次报错/复发事件</span>**（2026-08-06 原始事件 1 次 + 复发 11 次）。高频根因为 **「订阅更新清 OpenAI 分流规则」**（台账累计 23 次，以 04 为主发地）与 **「Vortex 被切 mode 异常（direct/global）」**（台账累计 12 次，本文档/04/24 各多次）。
+> [!summary] 📊 报错统计速览（截至 2026-12-14）
+> 🔥 **本文档共记录 <span style="color:#e74c3c">13 次报错/复发事件</span>**（2026-08-06 原始事件 1 次 + 复发 12 次）。高频根因为 **「订阅更新清 OpenAI 分流规则」**（台账累计 23 次，以 04 为主发地）与 **「Vortex 被切 mode 异常（direct/global）」**（台账累计 13 次，本文档/04/24 各多次）。
 >
 > | 根因 | 台账累计 | 主要发生地 |
 > |------|:---:|------|
 > | 🟠 青旅公共网络抖动（长连接偶发重建） | **3** | 05 |
 > | 🔴 订阅更新清 OpenAI 分流规则 | **23** | 04（为主）/ 05 / 06 / 24 |
-> | 🔴 Vortex 被切 mode 异常（direct/global，隧道未建立） | **12** | 05 / 04 / 24 |
+> | 🔴 Vortex 被切 mode 异常（direct/global，隧道未建立） | **13** | 05 / 04 / 24 |
 > | 🟠 节点质量波动 / 机场线路故障 | **7** | 04 / 05 / 24 |
 > | 🔴 Codex 应用未运行 / AppsFolder 启动命令坑 | **4** | 05 |
 >
@@ -518,6 +520,37 @@ Vortex 控制 API（`http://127.0.0.1:39798`）查询结果：
 
 > [!warning] ⚠️ 关键认知（本次新增）
 > **「梯子开着」= 进程在跑 ≠ 流量在走代理**：Vortex 为"服务进程（Session 0）+ GUI"分离架构，GUI 不开则没人写 `ProxyEnable`——系统代理开关一关，Edge/Chrome/Firefox(type=5) 全部直连，校园网环境下等于没开梯子。<span style="color:#ff8c00">排查口诀：先查 ProxyEnable → 再走 7897 实测隧道 → 再查 mode/rules → 最后节点体检</span>。完整案例见 [[24-系统代理总开关关闭导致梯子开着也连不上外网（ProxyEnable=0）]]。
+
+## 🔁 复发记录（2026-12-14 18:56）：反重力 Agent execution terminated——运行态 mode 被切 global（第 13 次）
+
+> [!summary] 📌 复发摘要
+> 反重力（Google Antigravity）执行任务时弹窗「错误 Unknown: Agent execution terminated due to error.」（Error ID: e927dc3e-3753-4988-82e2-3b78848abe14-1）。翻其 Go 后端日志 `language_server.log`：18:26–18:33 报 <span style="color:#e74c3c">`proxyconnect tcp: dial tcp 127.0.0.1:7897: … actively refused it`</span>（当时 Vortex 未运行），18:38–19:01 报 <span style="color:#e74c3c">`net/http: TLS handshake timeout` 与 `EOF`</span>（`daily-cloudcode-pa.googleapis.com` / `aicode.googleapis.com`）。链路定位：Vortex 于 18:33/18:36 重启后<span style="color:#ff0000">运行态 `mode` 被切到 `global`</span>（磁盘 `config.yaml` 仍是 `rule`），GLOBAL 指向的 🇭🇰|香港-进阶IEPL 02 对 Google Cloud Code 端点不通 → 模型清单 / `loadCodeAssist` 全部超时 → 任务执行中止。处置：`PATCH /configs {"mode":"rule"}` 返回 **HTTP 204**；修复后走代理实测 `fetchAvailableModels` 1.43s、`loadCodeAssist` 2.16s 到达服务端，`language_server` 19:01:31 后不再报错（19:02:14/15 两条无错误 INFO）。<span style="color:#1e90ff">既不是账号/额度问题，也不是 [[42-反重力加载模型失败（Go后端不走系统代理）]] 的 N24（`proxyconnect` 报错证明代理环境变量已注入）。</span>
+
+### 诊断数据
+
+| 层级 | 检查项 | 结果 |
+|---|---|---|
+| 表象 | 反重力 UI 报错 | <span style="color:#e74c3c">「错误 Unknown: Agent execution terminated due to error.」</span>（Error ID: e927dc3e-…-1） |
+| 应用层 | 启动方式（`antigravity-launch.log`） | 11:56:10 `inject=True`（VBS 已注入代理）；18:28:03 曾出现 `proxyEnable=0 / proxyAlive=False / inject=False`；18:37:58 恢复 `inject=True` |
+| 代理配置 | 运行态 mode | <span style="color:#ff0000">`global`</span>（磁盘 `config.yaml` 是 `rule`） |
+| 代理配置 | GLOBAL 指向 | 🇭🇰\|香港-进阶IEPL 02 |
+| 环境层 | Vortex 进程 / 端口 | 进程在线、7897（mixed）监听、控制 API `127.0.0.1:39797` |
+| 环境层 | 系统代理 | `ProxyEnable=1 → 127.0.0.1:7897` |
+| 后端日志 | 18:26–18:33 | `proxyconnect tcp: dial tcp 127.0.0.1:7897: … actively refused it`（Vortex 未运行） |
+| 后端日志 | 18:38–19:01 | `net/http: TLS handshake timeout`（loadCodeAssist / fetchAvailableModels / fetchUserInfo / listExperiments / cascadeNuxes）+ `EOF`（`remote:listProjects`） |
+| 网络层 | 修复后走 7897 实测 | `POST …/fetchAvailableModels` 1.43s、`POST …/loadCodeAssist` 2.16s（401＝到达服务端）、`aicode` 404、`google` 204、`github` 200 ✅ |
+| 后端日志 | 修复后 | 最后一条错误 19:01:31；19:02:14/15 出现 `fetchAvailableModels`/`loadCodeAssist` INFO 且无后续错误 ✅ |
+
+### 修复与关键认知
+
+1. 修复命令：`curl -X PATCH http://127.0.0.1:39797/configs -H "Content-Type: application/json" -d '{"mode":"rule"}'` → **HTTP 204**（回读 `mode=rule`）。
+2. **UI 报错必须落到后端日志**："Agent execution terminated" 只是外壳，真正原因在 `%APPDATA%\Antigravity\logs\language_server.log`——先看日志再判断，别从 UI 文案猜。
+3. **`global` 是 `direct` 之外的第二种 mode 漂移变体**：`direct`＝代理端口变"直连放大器"，`global`＝全部流量强行走 GLOBAL 节点；共性都是<span style="color:#ff8c00">运行态 mode ≠ rule</span>，处置都是切回 rule——**要查的是运行态 `/configs`，磁盘配置往往仍是 rule**。
+4. **复发诱因**：Vortex 13:35–18:33 未运行（7897 拒绝连接），重启后运行态直接落在 global——与 2026-08-29 记录一致，**Vortex 重启后应顺手确认 `/configs.mode`**。
+5. **附带观察（未致错）**：本机 DNS 把 `www.google.com` 解析到 31.13.92.37（Facebook 段，DNS 污染）——走代理请求不受影响（修复后 google 实测 204），列观察项。
+
+> [!warning] ⚠️ 与既有档案区分
+> [[42-反重力加载模型失败（Go后端不走系统代理）]]（N24）：Go 后端**没拿到代理环境变量**（`connectex` 直连 Google 超时），修法是改快捷方式走 VBS 启动；**本次**：VBS 已注入代理（`proxyconnect` 证明请求已发往 7897），根因是**运行态 mode=global + GLOBAL 节点死亡**，修法是 PATCH 回 rule。
 
 ## 🔗 相关笔记与附件
 

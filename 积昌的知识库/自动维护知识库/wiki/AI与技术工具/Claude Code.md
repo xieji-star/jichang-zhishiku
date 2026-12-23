@@ -8,8 +8,9 @@ tags:
 source:
   - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/Claude Code从0~1的入门/Claude Code 从 0 到 1 完全使用教程（Obsidian版）.md]]"
   - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/Claude Code 入门与 GitHub 协作开发指南/Claude Code 入门与 GitHub 协作开发——完整使用指南（Obsidian版）.md]]"
+  - "[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/2026-12-23-Claude Opus 5.6 官方使用指南/2026-12-23-Claude Opus 5.6 官方使用指南.md]]"
 created: 2026-07-11
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 # Claude Code 完全使用指南
@@ -116,6 +117,15 @@ Claude Code（简称 CC）是 Anthropic 推出的终端交互式 AI 编程助手
 - Model Context Protocol：连接 AI 与外部工具/服务的"转接头"
 
 ## 关键概念
+
+### 2026-12 增补：Claude Opus 5.6 使用要点
+
+来源整理稿：[[总结好的大纲以及笔记/个人/技能/AI/Claude Code/2026-12-23-Claude Opus 5.6 官方使用指南/2026-12-23-Claude Opus 5.6 官方使用指南|Claude Opus 5.6 官方使用指南与实战技巧]]
+
+- 先拿旧模型没完成的真实任务重试新模型，并给出原任务、失败点与可核对的验收标准。
+- 日常代码先用 `medium`；难查 bug 再升 `high`，长时复杂任务可试 `xhigh`，`max` 用昂贵难题验证价值。
+- 六个实践方向：验收标准、草图并排对照、圈改禁改区域、把反馈写成检查步骤、未参与者独立复查、把测试轮次写进 `CLAUDE.md`。
+- API 智能体起步设置：`max_tokens=128000` + 流式响应；长任务按费用评估 1 小时提示词缓存。
 
 - **CLAUDE.md**：项目说明书，让 CC 快速理解项目。三级记忆第一优先级
 - **Auto Memory**：CC 自动记录的按需注入规则（`.claude/memory/`），第二优先级

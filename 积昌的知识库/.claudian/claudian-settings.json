@@ -56,8 +56,8 @@
       "selectedModels": [
         {
           "value": "opus",
-          "label": "deepseek-v4-1-flash-261017",
-          "description": "火山方舟 · 节省计划(额度可见) · deepseek-v4-1-flash-261017",
+          "label": "deepseek-flash",
+          "description": "deepseek-v4-flash copy · deepseek-flash",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -69,8 +69,8 @@
         },
         {
           "value": "sonnet",
-          "label": "deepseek-v4-1-flash-261017",
-          "description": "火山方舟 · 节省计划(额度可见) · deepseek-v4-1-flash-261017",
+          "label": "deepseek-flash",
+          "description": "deepseek-v4-flash copy · deepseek-flash",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -82,8 +82,8 @@
         },
         {
           "value": "haiku",
-          "label": "deepseek-v4-1-flash-261017",
-          "description": "火山方舟 · 节省计划(额度可见) · deepseek-v4-1-flash-261017",
+          "label": "deepseek-flash",
+          "description": "deepseek-v4-flash copy · deepseek-flash",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",

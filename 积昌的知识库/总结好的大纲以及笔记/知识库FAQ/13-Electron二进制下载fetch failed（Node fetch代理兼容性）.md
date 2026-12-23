@@ -4,7 +4,7 @@ type: "知识库 FAQ / 报错修复"
 date: 2026-08-24
 created: 2026-08-24
 updated: 2026-08-24
-environment: "🖥️ 本机（G:\微信聊天记录爬取\WeFlow 项目）"
+environment: '🖥️ 本机（G:\微信聊天记录爬取\WeFlow 项目）'
 tags:
   - Electron
   - npm

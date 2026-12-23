@@ -1451,6 +1451,48 @@ source: <原始文件名>
     - 连续文字超过 5-6 行必须拆分成分点或列表；宁可多分点，不要大段堆砌。
 11. **数学公式与符号 LaTeX 化（硬性规则）**：纪要中出现的数学运算符号与公式（希腊字母 α/β、积分 ∫、乘方 x²、分式、求和、极限等）一律用 LaTeX 格式完整显示——行内用 `$...$`、独立公式用 `$$...$$`，禁止把 Unicode 数学字符原样裸抄进笔记；详见下方"数学公式与符号 LaTeX 化"章节。
 
+## 🔴 frontmatter YAML 安全规范（硬性，2026-12-16 事故固化）
+
+> [!WARNING] 为什么必须有这一节
+> 2026-08-08 与 2026-12-16 两次出现 Obsidian 属性区显示「无效属性 / 显示源代码」的事故，根因都是 frontmatter YAML 写法非法。**任何文档创建/编辑（Write/Edit 修改 .md）完成后，都必须按本节自查，通过才算任务完成——这是所有文档产出的总闸。**
+
+### 写法规则（逐条硬性）
+
+1. **值中含 `: `（半角冒号+空格）必须加引号**——YAML 会把 `company: 猎豹移动（NYSE: CMCM）` 解析成嵌套 map，报 `mapping values are not allowed here`，Obsidian 显示「无效属性」。正例：`company: "猎豹移动（NYSE: CMCM）"`。**检查范围是所有字段的值，不限字段名**（自定义英文 key 如 `company`/`position`/`salary`/`location` 同样要查）。
+2. **值中 ` #`（空格+井号）会被当注释截断**——`标签: #简历素材 #求职准备` 会把整行变注释、标签全丢。标签一律用标准写法：`tags:` 换行后每行一个 `- 标签名`，标签名不带 `#` 前缀。
+3. **禁止用中文 `标签:` 字段名**——Obsidian 只识别英文 `tags:`。
+4. **双引号字符串内的反斜杠是转义符**——Windows 路径 `G:\微信聊天记录爬取\WeFlow` 中的 `\微`、`\W` 是非法转义，报 `while scanning a double-quoted scalar`。**含反斜杠的值一律用单引号**：`environment: 'G:\微信聊天记录爬取'`（单引号内不转义），或双引号里把 `\` 写成 `\\`。
+5. **禁止嵌套 map**——`key:` 下面再缩进 `子键: 值`，Obsidian 不支持嵌套属性，显示「无效属性」。需要复合信息就用单行文本+引号包裹。
+6. **合法的 List 值不要误判**：`tags`、`aliases`、`source`、`参考文献` 等字段的 YAML 列表（`- 项`）**是合法的**，Obsidian 支持列表属性，不是问题。
+7. **其他特殊起始字符**——值以 `@`、`` ` ``、`*`、`&`、`!`、`%`、`|`、`>`、`{`、`[`、`,` 开头时，一律加引号包裹。
+
+### 保存后强制自检（硬性步骤）
+
+每次 Write/Edit 生成或修改含 frontmatter 的 .md 后，必须执行以下自检，**不通过不得汇报完成**：
+
+```bash
+python -c "
+import io, yaml, sys
+sys.stdout.reconfigure(encoding='utf-8')
+p = r'<刚保存的文件绝对路径>'
+head = io.open(p, encoding='utf-8', errors='ignore').read(4000)
+lines = head.split('\n')
+i = 0
+while i < len(lines) and lines[i].strip() == '': i += 1
+assert lines[i].strip() == '---', '无 frontmatter'
+end = i + 1
+while lines[end].strip() != '---': end += 1
+data = yaml.safe_load('\n'.join(lines[i+1:end]))
+assert isinstance(data, dict), 'frontmatter 不是 map'
+bad = [k for k, v in data.items() if isinstance(v, dict)]
+print('嵌套 map:', bad if bad else '无')
+print('解析成功，键数:', len(data))
+"
+```
+
+- 输出 `解析成功` 且 `嵌套 map: 无` → 通过；
+- 任何异常或出现嵌套 map → 按上方规则修正后重新自检。
+
 ## 重点内容标记 / Highlighting Key Points
 
 1. 重点内容用 **图标（emoji）+ 文字颜色 + 加粗** 三种手段标记，确保重点一眼可见（用户明确要求重点必须突出）：

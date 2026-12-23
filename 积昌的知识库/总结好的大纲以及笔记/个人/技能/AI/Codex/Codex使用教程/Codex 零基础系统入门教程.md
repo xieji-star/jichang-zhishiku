@@ -450,3 +450,5 @@ Codex 会自动在自动化面板中设置好。
 - [[SKILL的定义以及使用]] — Skill 系统概念讲解
 - [[Claude Code打造AI秘书团]] — Claude Code 对比参考
 - [[关于MCP调用与子Agent的使用]] — MCP 与子 Agent 深入
+- [[2026-12-21-AI时代Git与GitHub完整教程]] — 通过 Codex 用自然语言完成 Git 存档、GitHub 备份、分支、worktree 与 PR 协作。
+- [[2026-12-18-GPT-6.3 Astra复原圆明园完整工作流]] — 用 Codex、持续模式与子 Agent 驱动 Blender 的大型三维创作案例。

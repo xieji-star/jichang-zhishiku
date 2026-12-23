@@ -3,7 +3,7 @@ title: "WebSearch 火山方舟 403 与 WebFetch 域名验证失败的联网调�
 type: "知识库 FAQ / 报错修复"
 date: 2026-12-05
 created: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-16
 tags:
   - 报错修复
   - WebSearch
@@ -16,13 +16,13 @@ source: "2026-12-05 JD 深度剖析任务中 WebSearch/WebFetch 不可用事件�
 
 # WebSearch 火山方舟 403 与 WebFetch 域名验证失败 — 联网调研替代方案
 
-> [!summary] 📊 报错统计速览（截至 2026-12-14）
-> - **本文档累计报错事件**：<span style="color:#e74c3c">**1 次原始事件 + 4 次复发 = 5 次**</span>
+> [!summary] 📊 报错统计速览（截至 2026-12-19）
+> - **本文档累计报错事件**：<span style="color:#e74c3c">**1 次原始事件 + 7 次复发 = 8 次**</span>
 > - 根因拆分：
 >
 > | 根因 | 台账累计 | 主要发生地 |
 > | :--- | :---: | :--- |
-> | 联网调研工具后端不可用（WebSearch 火山方舟 403 + WebFetch 域名验证失败） | 5（N22） | JD 深度剖析任务联网调研；即梦发票与境外软件报销调研；字节跳动新媒体运营 JD 调研；黑龙江大学艺术类课程分类调研；Antigravity「重置卡」概念调研 |
+> | 联网调研工具后端不可用（WebSearch 火山方舟 403 + WebFetch 域名验证失败） | 8（N22） | JD 深度剖析任务联网调研；即梦发票与境外软件报销调研；字节跳动新媒体运营 JD 调研；黑龙江大学艺术类课程分类调研；Antigravity「重置卡」概念调研；亚信云网 AI 产品用户增长 JD 调研；猎豹移动 AI 短视频运营 JD 调研；黑龙江大学教师系统登录 IP 查询调研 |
 >
 > 📊 完整统计口径见 [[00-报错统计台账]]
 
@@ -449,4 +449,138 @@ for url, title in pat.findall(html)[:6]:
 
 ---
 
+## 🔁 复发记录（2026-12-15 10:58）：亚信云网「AI产品用户增长实习生」JD 调研再次触发 WebSearch 403 与 WebFetch 域名验证失败
+
+> [!warning] 复发结论
+> 与 2026-12-05 原始事件 <span style="color:#e74c3c">**同根因**</span>：WebSearch 火山方舟后端 403、WebFetch 域名安全验证服务不可用；<span style="color:#27ae60">**本地网络正常**</span>，两个工具<span style="color:#e74c3c">**仍未恢复**</span>。本次调研对象全部为国内站点（360 搜索 + 亚信安全/亚信科技官网），直连即可完成。
+
+### 1. 本次场景与报错原文
+
+- **任务**：为「北京亚信云网安全科技有限公司 · AI产品用户增长实习生」岗位做 JD 深度剖析，需要联网调研公司背景、股权关系、产品线与薪资水平。
+- **WebSearch**：返回 <span style="color:#e74c3c">`Failed to authenticate. API Error: 403 Access denied for web search. Please go to the Volcano Ark Console to verify the activation status.`</span>
+- **WebFetch**：对目标网页返回 <span style="color:#e74c3c">`Unable to verify if domain ... is safe to fetch. This may be due to network restrictions ...`</span>，无法抓取。
+
+### 2. 复现与三层诊断
+
+| 层级 | 证据 | 判定 |
+| :--- | :--- | :---: |
+| **工具/服务层（主因）** | WebSearch 403 明确指向 Volcano Ark 激活状态；WebFetch 域名验证失败 | <span style="color:#e74c3c">**服务端未恢复，本地不可修**</span> |
+| **网络层（非主因）** | 360 搜索两轮查询均 HTTP 200 并解析出真实结果；亚信安全官网 `www.asiainfo-sec.com` 与亚信科技官网 `www.asiainfo.com` 均 HTTP 200 | <span style="color:#27ae60">**本地网络正常**</span> |
+| **环境层（非主因）** | 本次目标全部为国内站点，直连完成；未改动任何本地配置；仅补 `sys.stdout.reconfigure(encoding="utf-8")` 解决控制台 GBK 编码报错（`UnicodeEncodeError: 'gbk' codec can't encode character '﻿'`） | <span style="color:#f39c12">**无本地可改项**</span> |
+
+### 3. 替代链路与本次产出
+
+- **替代链路**：沿用「360 搜索（`www.so.com/s?q=`，UA 伪装 + 解析 `<h3>` 标题与 `res-desc/summary` 摘要）+ 官网 requests 直连」方案。
+- **成功获取的信息**：
+  - **北京亚信云网安全科技有限公司**：成立于 2021-05-06，法定代表人马红军，公开检索参保人数约 335，<span style="color:#27ae60">**亚信安全全资子公司**</span>；2026-06 亚信成都拟增资 **9100 万元**；
+  - **亚信安全（688225.SH）**：科创板上市安全厂商，AI 安全产品线包括 **AI XDR 2026**、**AI 网关·智能体安全版**（2025-12-01 发布）、**智能体身份安全（ATF）**、**Token 运营平台/算力安全底座**、**AIStorm** 等；公开报道 **AI 安全订单超 5900 万元**（2026-09）；客户涉及三大运营商、南京银行、券商；
+  - **官网可用性**：`asiainfo-sec.com` 200、`asiainfo.com` 200。
+- **产出**：完成《北京亚信云网AI产品用户增长实习生_深度分析报告》与《2026.12.15-亚信云网AI产品用户增长-3分钟自我介绍稿》；<span style="color:#e67e22">**薪资对比区间因 WebSearch 受限已如实标注为推测值**</span>。
+
+### 4. 验证结果
+
+| 验证项 | 结果 |
+| :--- | :--- |
+| WebSearch 恢复 | <span style="color:#e74c3c">未恢复（403，服务端）</span> |
+| WebFetch 恢复 | <span style="color:#e74c3c">未恢复（域名验证失败）</span> |
+| 360 搜索 | <span style="color:#27ae60">可用（两轮查询均返回真实结果）</span> |
+| 官网直连 | <span style="color:#27ae60">可用（2 个站点 HTTP 200）</span> |
+| 任务完成 | <span style="color:#27ae60">完成（公司背调与 JD 分析均落盘，数据口径如实标注）</span> |
+
+### 5. 遗留事项
+
+- <span style="color:#f39c12">**WebSearch 鉴权状态仍需用户在 Volcano Ark 控制台核实**</span>：若账号欠费/服务未激活，需用户侧处理，本机无法代改。
+- <span style="color:#f39c12">**WebFetch 域名验证服务仍不可用**</span>：后续联网调研统一走 `requests` + 360/搜狗 + 官网直连。
+- 本次临时脚本 `_yaxin_company_search.py`、`_yaxin_company_search2.py` 位于 `资料库/中间文件/脚本/`，任务结束后清理。
+
+---
+
+## 🔁 复发记录（2026-12-16 14:19）：猎豹移动「AI短视频运营实习生」JD 调研再次触发 WebSearch 403 与 WebFetch 域名验证失败
+
+> [!warning] 复发结论
+> 与 2026-12-05 原始事件 <span style="color:#e74c3c">**同根因**</span>：WebSearch 火山方舟后端 403、WebFetch 域名验证服务不可用；<span style="color:#27ae60">**本地网络正常**</span>，两个工具<span style="color:#e74c3c">**仍未恢复**</span>。本次共跑 4 轮脚本（360 搜索 + 页面直连），全部一次成功。
+
+### 1. 本次场景与报错原文
+
+- **任务**：为「猎豹移动 · AI短视频运营实习生」（BOSS 直聘，200-220 元/天）做 JD 深度剖析，需调研公司业务结构、EasyClaw 产品归属、财报数据、办公地址、薪资行情与员工规模。
+- **WebSearch**：返回 <span style="color:#e74c3c">`Failed to authenticate. API Error: 403 Access denied for web search. Please go to the Volcano Ark Console to verify the activation status. Request id: 0217974016861997a1d4bf881c2833fb0e5e9d4efa0eb39f6277`</span>
+- **WebFetch**：对 `www.cmcm.com` 返回 <span style="color:#e74c3c">`Unable to verify if domain www.cmcm.com is safe to fetch. This may be due to network restrictions or enterprise security policies blocking claude.ai.`</span>
+
+### 2. 复现与三层诊断
+
+| 层级 | 证据 | 判定 |
+| :--- | :--- | :---: |
+| **工具/服务层（主因）** | WebSearch 403 明确指向 Volcano Ark 激活状态；WebFetch 对猎豹官网域名验证失败 | <span style="color:#e74c3c">**服务端未恢复，本地不可修**</span> |
+| **网络层（非主因）** | 360 搜索 10 组查询全部 HTTP 200 并解析出真实结果；`cmcm.com` 200（269KB）、`easyclaw.cn` 200、新浪财经/网易/观察者等页面均 200 | <span style="color:#27ae60">**本地网络正常**</span> |
+| **环境层（非主因）** | 沿用既有脚本骨架，仅新增 `sys.stdout.reconfigure(encoding="utf-8")`；所有 Bash 调用带 `dangerouslyDisableSandbox: true` 允许联网 | <span style="color:#f39c12">**无本地可改项**</span> |
+
+### 3. 替代链路与本次产出
+
+- **替代链路**：360 搜索（`www.so.com/s`，UA 伪装 + `res-title/data-mdurl` 正则）+ requests 直连目标页（去 script/style 后转纯文本）。
+- **本次新增的可用/不可用站点清单**（供后续复用）：
+
+| 站点 | 本次状态 | 备注 |
+| :--- | :--- | :--- |
+| 360 搜索 | <span style="color:#27ae60">可用（10+4+4 组查询）</span> | 常规可用 |
+| cmcm.com / easyclaw.cn | <span style="color:#27ae60">可用</span> | 官网直连正常 |
+| 新浪财经 / 网易 / 观察者风闻 / 36kr 快讯 / 极客公园转载 | <span style="color:#27ae60">多数可用</span> | 36kr 正文页返回"火山引擎安全检测"占位页，改用快讯标题 |
+| 职友集（jobui.com） | <span style="color:#27ae60">可用（本次 4 个页面均 200）</span> | 与原始事件"55 字节拦截"不同，本次正常；薪酬页样本量大，是薪资调研首选 |
+| 企查查 | <span style="color:#e74c3c">不可用</span> | 返回加密 JSON 壳（`var arg1=` 反爬） |
+| 知乎 | <span style="color:#e74c3c">不可用（403）</span> | 员工口碑未能核验，报告中如实标注 |
+| BOSS 直聘（职位/评价页） | <span style="color:#e74c3c">不可用</span> | 返回"请稍候"加载壳 |
+| 水滴信用（shuididp.cn） | <span style="color:#27ae60">可用</span> | <span style="color:#2980b9">**新发现**：工商信息（成立时间/股东/注册资本/社保人数）抓取效果好，可作企查查的替代</span> |
+
+- **成功获取的关键信息**：
+  - **猎豹移动**（NYSE: CMCM）：2025 年收入 11.504 亿元（+42.6%），AI 及其他业务 5.4 亿（+84.7%，占比 46.5%，板块亏损约 2.7 亿）；三大板块 = AI 机器人（猎户星空）+ 猎豹出海（FastGrow 等）+ App 应用（清理大师等现金牛）；
+  - **EasyClaw 归属实锤**：猎豹自研 Agent 技术栈，极客公园报道"傅盛春节养的龙虾底层跑的就是 EasyClaw"；运营主体**北京灵豹智能科技有限公司**（2025-03-27 成立、法人独资、注册资本 2000 万、社保 5 人、股东珠海豹豹红科技 100%、邮箱域名 cmcm.com）；
+  - **办公地址**：朝阳区姚家园南路1号惠通时代广场8号楼（BOSS 商圈标签"定福庄"为误标口径说明）；
+  - **薪资行情**：北京短视频剪辑实习生 94.4% 拿 2-4.5K/月（18 份样本，截至 2026-12-16）；同岗实例新东方/用友/途家 150-200 元/天；猎豹 2026-04 历史同岗 180-200 元/天。
+- **产出**：《猎豹移动AI短视频运营实习生_深度分析报告》（`总结好的大纲以及笔记/实习就业/自己的素材库/JD深度剖析/新媒体运营/`）。
+
+### 4. 验证结果
+
+| 验证项 | 结果 |
+| :--- | :--- |
+| WebSearch 恢复 | <span style="color:#e74c3c">未恢复（403，服务端）</span> |
+| WebFetch 恢复 | <span style="color:#e74c3c">未恢复（域名验证失败）</span> |
+| 360 搜索 | <span style="color:#27ae60">可用（3 轮共 18 组查询全部有结果）</span> |
+| 官网/媒体页直连 | <span style="color:#27ae60">可用（4 轮共 21 个页面，核心页面全 200）</span> |
+| 任务完成 | <span style="color:#27ae60">完成（公司背调、产品归属、财报、薪资、规模均落盘；反爬未取到的口碑项如实标注）</span> |
+
+### 5. 遗留事项
+
+- <span style="color:#f39c12">**WebSearch 鉴权状态仍需用户在 Volcano Ark 控制台核实**</span>：若账号欠费/服务未激活，需用户侧处理，本机无法代改。
+- <span style="color:#f39c12">**WebFetch 域名验证服务仍不可用**</span>：后续联网调研继续走 `requests` + 360/搜狗 + 官网直连。
+- 本次临时脚本 `_liebao_research.py`、`_liebao_detail.py`、`_liebao_salary.py`、`_liebao_last.py` 与文本产物 `_liebao_search_out.txt`、`_liebao_pages.txt`、`_liebao_salary.txt`、`_liebao_last.txt` 均位于 `资料库/中间文件/`，任务结束后清理。本次同时新发现**水滴信用（shuididp.cn）可作企查查替代**，已记入上方站点清单。
+
+---
+
+## 🔁 复发记录（2026-12-19 10:45）：黑龙江大学教师系统登录 IP 查询调研再次触发 WebSearch 403
+
+### 1. 触发场景
+
+- 用户询问"黑龙江大学教师系统怎么查看教师的网络 IP、需要点哪个网站"，需联网核实黑大各系统入口、服务与联系方式。
+- WebSearch 连续 2 次返回 `Failed to authenticate. API Error: 403 Access denied for web search`（Volcano Ark 鉴权失败），与既有根因一致；本地网络正常（官网直连全部 200）。
+
+### 2. 替代链路（360 搜索 + 官网 curl 直连）
+
+- **360 搜索（4 组查询均返回真实结果）** 锁定黑大相关站点；**官网直连逐一核实**：
+  - `network.hlju.edu.cn`（信息与网络中心）：教师服务 6 项（电子邮件/计算机检测/统一身份认证/办公区网络帐号/一卡通/教师 VPN）、服务热线 86608014、投诉 86604338；
+  - `jwc.hlju.edu.cn`（教务处）：本科教学综合管理系统 `xsxk.hlju.edu.cn`、智慧教学平台 `mooc.hlju.edu.cn`、电话 0451-86608133；
+  - `hr.hlju.edu.cn`（人事处）：电话 0451-86608342；
+  - `xyw.hlju.edu.cn`（校园信息门户）/ `ggfwpt.hlju.edu.cn`（公共服务平台）：均 200 可访问。
+- **探测结论**：`jwgl.hlju.edu.cn` 不存在（HTTP 000）；教师登录 IP 属各系统后台日志与统一身份认证日志，仅对应系统管理员（教务处/人事处/信息与网络中心）在授权下可查，无公开自助查询入口。
+
+### 3. 验证结果
+
+| 验证项 | 结果 |
+| :--- | --- |
+| WebSearch 恢复 | <span style="color:#e74c3c">未恢复（403，服务端）</span> |
+| 360 搜索 | <span style="color:#27ae60">可用（4 组查询有结果）</span> |
+| 黑大官网直连 | <span style="color:#27ae60">可用（network/jwc/hr/xyw/ggfwpt 均 200）</span> |
+| 任务完成 | <span style="color:#27ae60">完成（查询路径、权限边界、部门入口与电话均已核实）</span> |
+
+---
+
 > 📌 **一句话总结**：<span style="color:#e74c3c">**WebSearch/WebFetch 的 403 是服务端问题，本地修不了；但 360/搜狗 + 代理 + 官网直连足以完成公开信息调研——关键是快速识别、立即切换、如实标注数据口径。**</span>
+
